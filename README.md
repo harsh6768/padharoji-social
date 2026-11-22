@@ -113,12 +113,26 @@ Help: https://help.instagram.com/502981923235522
 This makes a **system-user token that never expires**, so there's no renewal later.
 
 1. In **1. Configure your app**, click **Create new configuration**.
+
+   ![API setup with Unified login: Create new configuration](docs/images/e1-unified-login-create-configuration.png)
+
 2. Name: **Padharoji posting**. Keep Login variation **General**, Access token **System-user access token**, Expiration **Never** → **Next**.
+
+   ![Confirm configuration: system-user token that never expires](docs/images/e2-confirm-configuration.png)
+
 3. **Assets:** select the Instagram account **padharoji.co.in**. The ad account is optional, so skip it.
    - Not listed? Finish part D, then refresh.
 4. **Permissions:** keep **instagram_basic** and **instagram_content_publish** ticked. The ads, messages and comments ones aren't needed and can be unticked → **Create**.
 5. Back on the page, select **Padharoji posting** in step 1's configuration box.
 6. Expand **2. Generate access tokens** → **Generate token** next to padharoji.co.in → **Copy**.
+   - Meta opens a login page. Choose **Continue with** your Facebook account (the one that owns the Padharoji portfolio):
+
+     ![Log in to Business Tools: continue with your Facebook account](docs/images/e3-business-login.png)
+
+   - Next, select the portfolio **Padharoji** and the Instagram account **padharoji.co.in**, skip the ad account, then click **Next** and allow everything. If only your personal Instagram account is listed, stop and do part D first.
+
+     ![Choose the business assets: pick padharoji.co.in](docs/images/e4-choose-instagram-account.png)
+
 7. Also copy the **Instagram account ID**: in the **2. Generate access tokens** table, it's the long blue number (about 17 digits, starting 1784…) under padharoji.co.in's name. This goes into `IG_USER_ID`.
    - Backup: open `https://graph.instagram.com/me?fields=user_id,username&access_token=` in your own browser with the token pasted at the end (IGAA tokens). It shows the ID. Don't share that link.
    - Look at the token's first letters: if it starts with **IGAA**, you'll also add the secret `IG_API_HOST` = `graph.instagram.com` in part G. If it starts with **EAA**, nothing extra is needed.
