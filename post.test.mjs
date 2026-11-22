@@ -15,6 +15,6 @@ test('only approved items at or after their time are due', () => {
 })
 
 test('Supabase key goes in the right headers', () => {
-  assert.deepEqual(storageAuth('sb_secret_abc'), { apikey: 'sb_secret_abc' })
+  assert.deepEqual(storageAuth('sb_secret_abc'), { apikey: 'sb_secret_abc', Authorization: 'Bearer sb_secret_abc' })
   assert.deepEqual(storageAuth('eyJx'), { apikey: 'eyJx', Authorization: 'Bearer eyJx' })
 })

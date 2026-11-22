@@ -20,8 +20,8 @@ async function call(path, params = {}, method = 'POST') {
   return body
 }
 
-/** Old service_role keys are JWTs (eyJ...) and go in Authorization; new secret keys (sb_secret_...) go only in apikey. */
-export const storageAuth = (key) => (key?.startsWith('eyJ') ? { apikey: key, Authorization: `Bearer ${key}` } : { apikey: key })
+/** Storage wants the key in both headers, for old service_role keys (eyJ...) and new secret keys (sb_secret_...). */
+export const storageAuth = (key) => ({ apikey: key, Authorization: `Bearer ${key}` })
 
 async function upload(file) {
   const type = file.endsWith('.mp4') ? 'video/mp4' : 'image/png'
