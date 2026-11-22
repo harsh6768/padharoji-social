@@ -1,6 +1,6 @@
 # padharoji-social
 
-Posts Padharoji's Instagram (@padharoji.co.in) automatically. Now: one post a day for the first week (23-29 Nov), then every other day.
+Posts Padharoji's Instagram (@padharoji.co.in) automatically. Now: one post a day for the first week (24-30 Nov), then every other day.
 
 - `queue/*.json`: one file per week. Each post has a date, a time (IST), a type (`image`, `carousel`, `reel`), its files in `media/`, a caption and a status.
 - Status: `preview` (waiting for Harsh's OK) → `approved` (will post at its time) → `posted` (set by the job).
