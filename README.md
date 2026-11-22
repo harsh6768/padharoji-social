@@ -1,10 +1,10 @@
 # padharoji-social
 
-Posts Padharoji's Instagram (@padharoji.co.in) automatically, twice a day.
+Posts Padharoji's Instagram (@padharoji.co.in) automatically. Now: one post a day for the first week (1-7 Dec), then every other day.
 
 - `queue/*.json`: one file per week. Each post has a date, a time (IST), a type (`image`, `carousel`, `reel`), its files in `media/`, a caption and a status.
 - Status: `preview` (waiting for Harsh's OK) → `approved` (will post at its time) → `posted` (set by the job).
-- `.github/workflows/post.yml` runs at 12:30 PM and 8:30 PM IST. It posts every approved item that is due and saves the new status back to the repo.
+- `.github/workflows/post.yml` runs at 12:30 PM and 8:30 PM IST (all posts are set for 8:30 PM for now). It posts every approved item that is due and saves the new status back to the repo.
 - If something fails, the run stops and GitHub emails you. A post is marked `posted` only after Instagram confirms it, so nothing is ever posted twice.
 - Tests: `node --test`
 
@@ -188,7 +188,7 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 
 # Every week
 
-1. Harsh gets a preview of next week's 14 posts and says OK, or asks for changes.
+1. Harsh gets a preview of the next batch of posts and says OK, or asks for changes.
 2. The approved week is added to `queue/` with `"status": "approved"`.
 3. To stop one post: change its status back to `preview` before its time.
 4. To pause everything: **Actions → Post to Instagram → ⋯ → Disable workflow**. Enable it again the same way.

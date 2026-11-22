@@ -24,7 +24,7 @@
  },
  {
   "date": "2026-12-02",
-  "time_ist": "12:30",
+  "time_ist": "20:30",
   "type": "carousel",
   "files": [
    "launch-carousel/slide-1.png",
@@ -38,7 +38,17 @@
   "status": "approved"
  },
  {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
+  "time_ist": "20:30",
+  "type": "image",
+  "files": [
+   "week1/day3-founder-1.png"
+  ],
+  "caption": "Why Padharoji? 🙏\n\nEvery Indian wedding runs on love, and on a hundred phone calls. Who's coming, which room, which train, who goes to the station.\n\nI built Padharoji so families can spend those days together, not on the phone. One link per family, and every answer in one calm place.\n\nIf it helps your family's wedding, that's all I hoped for. Padharo sa 🪔\n\n– Harsh\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
+  "status": "approved"
+ },
+ {
+  "date": "2026-12-04",
   "time_ist": "20:30",
   "type": "reel",
   "files": [
@@ -48,28 +58,8 @@
   "status": "approved"
  },
  {
-  "date": "2026-12-03",
-  "time_ist": "12:30",
-  "type": "image",
-  "files": [
-   "week1/day3-founder-1.png"
-  ],
-  "caption": "Why Padharoji? 🙏\n\nEvery Indian wedding runs on love, and on a hundred phone calls. Who's coming, which room, which train, who goes to the station.\n\nI built Padharoji so families can spend those days together, not on the phone. One link per family, and every answer in one calm place.\n\nIf it helps your family's wedding, that's all I hoped for. Padharo sa 🪔\n\n– Harsh\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
-  "status": "approved"
- },
- {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "week1/day3-reel-app-tour.mp4"
-  ],
-  "caption": "Your whole wedding, one app 📲\n\nHome ➜ what to do next\nGuests ➜ every family, every reply\nRooms ➜ who stays where\nPickups ➜ station and airport, sorted\nBudget ➜ two families, two books\nInvites ➜ 34 designs, every faith\n\nTry it at padharoji.co.in (link in bio)\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
-  "status": "approved"
- },
- {
-  "date": "2026-12-04",
-  "time_ist": "12:30",
   "type": "carousel",
   "files": [
    "week1/day4-invites-1.png",
@@ -82,18 +72,18 @@
   "status": "approved"
  },
  {
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "time_ist": "20:30",
   "type": "reel",
   "files": [
-   "week1/day4-reel-designs.mp4"
+   "week1/day3-reel-app-tour.mp4"
   ],
-  "caption": "34 invite designs. Which one is yours? 👀\n\nMarigold, Mehendi Hands, Royal Elephants, Diya Night, Kerala Backwaters and many more. Every family sees it with their own name.\n\nComment your favourite 👇\n\n#Padharoji #WeddingInvite #WeddingInvitation #DigitalInvite #IndianWedding #ShaadiCard #EInvite #WeddingRSVP",
+  "caption": "Your whole wedding, one app 📲\n\nHome ➜ what to do next\nGuests ➜ every family, every reply\nRooms ➜ who stays where\nPickups ➜ station and airport, sorted\nBudget ➜ two families, two books\nInvites ➜ 34 designs, every faith\n\nTry it at padharoji.co.in (link in bio)\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
   "status": "approved"
  },
  {
-  "date": "2026-12-05",
-  "time_ist": "12:30",
+  "date": "2026-12-07",
+  "time_ist": "20:30",
   "type": "carousel",
   "files": [
    "week1/day5-faith-1.png",
@@ -107,18 +97,18 @@
   "status": "approved"
  },
  {
-  "date": "2026-12-05",
+  "date": "2026-12-09",
   "time_ist": "20:30",
   "type": "reel",
   "files": [
-   "week1/day5-reel-faith-filter.mp4"
+   "week1/day4-reel-designs.mp4"
   ],
-  "caption": "Nikah, Anand Karaj, church, pheras, and more 💛\n\nFilter invite designs by faith on Padharoji. padharoji.co.in\n\n#Padharoji #Nikah #AnandKaraj #ChristianWedding #ParsiWedding #BuddhistWedding #InterfaithWedding #IndianWedding #WeddingInvite",
+  "caption": "34 invite designs. Which one is yours? 👀\n\nMarigold, Mehendi Hands, Royal Elephants, Diya Night, Kerala Backwaters and many more. Every family sees it with their own name.\n\nComment your favourite 👇\n\n#Padharoji #WeddingInvite #WeddingInvitation #DigitalInvite #IndianWedding #ShaadiCard #EInvite #WeddingRSVP",
   "status": "approved"
  },
  {
-  "date": "2026-12-06",
-  "time_ist": "12:30",
+  "date": "2026-12-11",
+  "time_ist": "20:30",
   "type": "carousel",
   "files": [
    "week1/day6-checklist-1.png",
@@ -129,7 +119,7 @@
   "status": "approved"
  },
  {
-  "date": "2026-12-06",
+  "date": "2026-12-13",
   "time_ist": "20:30",
   "type": "reel",
   "files": [
@@ -139,8 +129,8 @@
   "status": "approved"
  },
  {
-  "date": "2026-12-07",
-  "time_ist": "12:30",
+  "date": "2026-12-15",
+  "time_ist": "20:30",
   "type": "carousel",
   "files": [
    "week1/day7-rooms-1.png",
@@ -152,7 +142,17 @@
   "status": "approved"
  },
  {
-  "date": "2026-12-07",
+  "date": "2026-12-17",
+  "time_ist": "20:30",
+  "type": "reel",
+  "files": [
+   "week1/day5-reel-faith-filter.mp4"
+  ],
+  "caption": "Nikah, Anand Karaj, church, pheras, and more 💛\n\nFilter invite designs by faith on Padharoji. padharoji.co.in\n\n#Padharoji #Nikah #AnandKaraj #ChristianWedding #ParsiWedding #BuddhistWedding #InterfaithWedding #IndianWedding #WeddingInvite",
+  "status": "approved"
+ },
+ {
+  "date": "2026-12-19",
   "time_ist": "20:30",
   "type": "reel",
   "files": [
