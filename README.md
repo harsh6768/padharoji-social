@@ -197,7 +197,7 @@ Fill these in on your phone: profile → **Edit profile**. Switch to a Business 
 | Username | `padharoji.co.in` |
 | Category | **App page** (Edit profile → Category) |
 | Bio | below (copy it as 4 lines) |
-| Link | `https://padharoji.co.in/?utm_source=instagram&utm_medium=bio` (Edit profile → Links → Add external link, title **Padharoji**). The ending shows Instagram visits in Google Analytics. |
+| Link | `https://padharoji.co.in` in **Edit profile → Links → Add external link**, title **Padharoji**. Type it by hand. |
 | Contact | Edit profile → Contact options → your support email |
 
 Bio (150 characters max, and Instagram counts emojis and line breaks too). Put the website only in **Links**, not in the bio. This one fits easily:
@@ -217,6 +217,10 @@ All in one calm place 👇
 ```
 
 If Instagram still says it's too long, delete the last line.
+
+**Link gotchas (what happened on 23 Nov 2026):**
+- A link typed in the bio text is never clickable. Only the **Links** field makes a tappable link. So the bio has no link in it.
+- Pasting `https://padharoji.co.in/?utm_source=instagram&utm_medium=bio` gave "Enter a valid link". The plain `https://padharoji.co.in`, typed by hand, worked. Pasted text can carry a hidden space or character. Instagram visits can still be seen in Google Analytics under the referral source `instagram.com`.
 
 Story highlights (add later): How it works · Invites · Rooms · Pickups · Budget · FAQ.
 
