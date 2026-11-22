@@ -1,6 +1,6 @@
 # padharoji-social
 
-Posts Padharoji's Instagram (@padharoji.co.in) on a schedule.
+Posts Padharoji's Instagram (@padharoji.co.in) on a schedule. First time? Follow [SETUP.md](SETUP.md).
 
 - `queue/*.json`: one file per week. Each post has a date, a time (IST), a type (`image`, `carousel`, `reel`), its files in `media/`, a caption and a status.
 - Status: `preview` (waiting for Harsh's OK) → `approved` (will post at its time) → `posted` (set by the job).
