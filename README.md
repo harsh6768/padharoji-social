@@ -59,6 +59,7 @@ Help: https://help.instagram.com/502981923235522
 1. Click **Create a business portfolio** (or **Create account**).
 2. Business portfolio name: **Padharoji**.
 3. Enter your first name, last name and a business email you check.
+   - **Website:** Meta asks for the business website, and it's required. Enter **https://padharoji.co.in**.
 4. Click **Create** (or **Submit**).
 5. Open the email from Meta and click **Confirm now**.
 
