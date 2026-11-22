@@ -119,7 +119,8 @@ This makes a **system-user token that never expires**, so there's no renewal lat
 4. **Permissions:** keep **instagram_basic** and **instagram_content_publish** ticked. The ads, messages and comments ones aren't needed and can be unticked → **Create**.
 5. Back on the page, select **Padharoji posting** in step 1's configuration box.
 6. Expand **2. Generate access tokens** → **Generate token** next to padharoji.co.in → **Copy**.
-7. Also copy the **Instagram account ID** (the long number shown with the account, starting 1784…).
+7. Also copy the **Instagram account ID**: in the **2. Generate access tokens** table, it's the long blue number (about 17 digits, starting 1784…) under padharoji.co.in's name. This goes into `IG_USER_ID`.
+   - Backup: open `https://graph.instagram.com/me?fields=user_id,username&access_token=` in your own browser with the token pasted at the end (IGAA tokens). It shows the ID. Don't share that link.
    - Look at the token's first letters: if it starts with **IGAA**, you'll also add the secret `IG_API_HOST` = `graph.instagram.com` in part G. If it starts with **EAA**, nothing extra is needed.
    - Leave **Webhook Subscription** off.
 8. **Never** paste the token into chat, email, a doc or a file. It goes only into GitHub secrets (part G).
