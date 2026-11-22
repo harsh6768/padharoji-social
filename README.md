@@ -48,7 +48,7 @@ Help page: https://help.instagram.com/502981923235522
 2. Click **My Apps** (top right), then **Create App**. If it asks you to register as a developer first, accept and verify your phone or email.
    - **App details:** App name **Padharoji Social**, and your email as contact. Click **Next**.
    - **Use cases:** pick **"Manage messaging & content on Instagram"**. Click **Next**.
-   - **Business:** choose **"I don't want to connect a business portfolio yet"**. Click **Next**.
+   - **Business:** Meta requires a business portfolio for the Instagram API. If you don't have one, click **Create a business portfolio** (or open https://business.facebook.com/ → **Create a business portfolio**). Name it **Padharoji**, add your name and a business email, and confirm the email. Then refresh this screen, select **Padharoji**, and click **Next**.
    - On the last screens, click **Next / Go to dashboard / Create app**. It may ask for your Facebook password.
 3. In the app dashboard, open **Instagram → API setup with Instagram login**.
 4. Under **Generate access tokens**, click **Add account** and log in as @padharoji.co.in. Allow the permissions **instagram_business_basic** and **instagram_business_content_publish**.
