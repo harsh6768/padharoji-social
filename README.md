@@ -100,7 +100,9 @@ This makes a **system-user token that never expires**, so there's no renewal lat
 4. **Permissions:** keep **instagram_basic** and **instagram_content_publish** ticked. The ads, messages and comments ones aren't needed and can be unticked → **Create**.
 5. Back on the page, select **Padharoji posting** in step 1's configuration box.
 6. Expand **2. Generate access tokens** → **Generate token** next to padharoji.co.in → **Copy**.
-7. Also copy the **Instagram account ID** (the long number shown with the account).
+7. Also copy the **Instagram account ID** (the long number shown with the account, starting 1784…).
+   - Look at the token's first letters: if it starts with **IGAA**, you'll also add the secret `IG_API_HOST` = `graph.instagram.com` in part G. If it starts with **EAA**, nothing extra is needed.
+   - Leave **Webhook Subscription** off.
 8. **Never** paste the token into chat, email, a doc or a file. It goes only into GitHub secrets (part G).
 
 ✅ *Done when:* you have the **account ID** (a number) and the **token** (long text) copied.
