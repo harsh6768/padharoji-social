@@ -155,10 +155,9 @@ Docs: https://developers.facebook.com/docs/instagram-platform/content-publishing
 1. In the left menu, click **Storage** → **New bucket**.
 2. Name: **social**. Turn **Public bucket** **on**. Leave everything else as is → **Save** (or **Create bucket**).
 3. Get the **Project URL**: left menu **Project Settings** (gear icon) → **Data API** (or **API**). Copy the URL, which looks like `https://sztprfjtncfmftvsvpuc.supabase.co`. This goes into `SUPABASE_URL`.
-4. Get the **secret key**: **Project Settings → API Keys**.
-   - If you see a **Secret keys** section, click **Create new secret key** (name it `padharoji-social`), then copy it (`sb_secret_…`).
-   - Or, under **Legacy API keys**, copy the **service_role** key (click **Reveal**; it starts with `eyJ…`).
-   - Either one works. It goes into `SUPABASE_SERVICE_KEY`. Never use the `anon` / publishable key here.
+4. Get the **service_role key**: **Project Settings → API Keys → Legacy API keys** (tab or section). Click **Reveal** next to **service_role** and copy it. It starts with `eyJ…`. This goes into `SUPABASE_SERVICE_KEY`.
+   - Use this legacy key, **not** a new `sb_secret_…` key. Supabase Storage rejects the new secret keys from scripts ("JWS Protected Header is invalid").
+   - Never use the `anon` / publishable key here.
 5. Add both in GitHub, as in part G: `SUPABASE_URL` and `SUPABASE_SERVICE_KEY`.
 
 ✅ *Done when:* the **social** bucket shows a "Public" label, and you have the Project URL and the service_role key.
@@ -178,7 +177,7 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 1. Click **New repository secret**. Name `IG_USER_ID`, Secret = the account ID from E7 → **Add secret**.
 2. Click **New repository secret**. Name `IG_TOKEN`, Secret = the token from E6 → **Add secret**.
 3. Click **New repository secret**. Name `SUPABASE_URL`, Secret = the Project URL from F3 → **Add secret**.
-4. Click **New repository secret**. Name `SUPABASE_SERVICE_KEY`, Secret = the secret key from F4 → **Add secret**.
+4. Click **New repository secret**. Name `SUPABASE_SERVICE_KEY`, Secret = the service_role key from F4 → **Add secret**.
 5. Open https://github.com/harsh6768/padharoji-social/actions → **Post to Instagram** → **Run workflow** → tick **Only check the setup (posts nothing)** → **Run workflow**.
 6. Wait about 1 minute and open the run. It should be green ✅ and show `Instagram OK: @padharoji.co.in` and `Supabase OK`. Nothing is posted.
 
@@ -206,7 +205,7 @@ GitHub emails you. Open the failed run in **Actions** and read the last red line
 | Message contains | What to do |
 | --- | --- |
 | `OAuthException` or `access token` | The token is wrong or was revoked. Make a new one (see "The token"). |
-| `upload ... 4xx` | Check `SUPABASE_URL` and `SUPABASE_SERVICE_KEY`, and that the `social` bucket is public. |
+| `upload ... 4xx` | Check `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (must be the legacy service_role key, `eyJ…`), and that the `social` bucket is public. |
 | `failed to process` | Instagram rejected the video. Check it's an H.264 MP4 in 9:16, at least 3 seconds long. |
 
 After fixing it, click **Re-run jobs**. Posts already published stay `posted` and won't be posted again.

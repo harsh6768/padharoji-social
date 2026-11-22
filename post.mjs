@@ -20,7 +20,7 @@ async function call(path, params = {}, method = 'POST') {
   return body
 }
 
-/** Storage wants the key in both headers, for old service_role keys (eyJ...) and new secret keys (sb_secret_...). */
+/** Storage wants the legacy service_role key (a JWT, eyJ...) in both headers. New sb_secret_ keys are rejected. */
 export const storageAuth = (key) => ({ apikey: key, Authorization: `Bearer ${key}` })
 
 async function upload(file) {
