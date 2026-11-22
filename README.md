@@ -50,8 +50,11 @@ Help page: https://help.instagram.com/502981923235522
    - **Use cases:** pick **"Manage messaging & content on Instagram"**. Click **Next**.
    - **Business:** Meta requires a business portfolio for the Instagram API. If you don't have one, click **Create a business portfolio** (or open https://business.facebook.com/ → **Create a business portfolio**). Name it **Padharoji**, add your name and a business email, and confirm the email. Then refresh this screen, select **Padharoji**, and click **Next**.
    - On the last screens, click **Next / Go to dashboard / Create app**. It may ask for your Facebook password.
-3. In the app dashboard, open **Instagram → API setup with Instagram login**.
-4. Under **Generate access tokens**, click **Add account** and log in as @padharoji.co.in. Allow the permissions **instagram_business_basic** and **instagram_business_content_publish**.
+3. In the app dashboard, open **Use cases → Instagram API → API setup with Unified login**. **Skip section 1** ("Configure your app"). It's only needed when other people log in, and we only post to our own account.
+4. Make @padharoji.co.in an Instagram Tester (needed before section 2 works):
+   - Click the **Roles** link in section 2 (or **App roles → Roles**), then **Add People → Instagram Tester**, type **padharoji.co.in**, and submit.
+   - Open https://www.instagram.com/accounts/manage_access/ logged in as @padharoji.co.in, go to the **Tester invites** tab, and click **Accept**.
+   - Back in the app, expand **2. Generate access tokens**, click **Add account**, and log in as @padharoji.co.in. Allow the permissions (instagram_business_basic and instagram_business_content_publish).
 5. Click **Generate token** next to the account. Copy:
    - the **access token**, which goes into `IG_TOKEN` in Step 4, and
    - the **Instagram user ID** shown next to the account, which goes into `IG_USER_ID`.
