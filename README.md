@@ -200,12 +200,11 @@ Fill these in on your phone: profile → **Edit profile**. Switch to a Business 
 | Link | `https://padharoji.co.in/?utm_source=instagram&utm_medium=bio` (Edit profile → Links → Add external link, title **Padharoji**). The ending shows Instagram visits in Google Analytics. |
 | Contact | Edit profile → Contact options → your support email |
 
-Bio (150 characters max; this one fits):
+Bio (150 characters max, and Instagram counts emojis and line breaks too). Put the website only in **Links**, not in the bio. This one fits easily:
 
 ```
 Your wedding guests, sorted 🪔
-RSVPs on WhatsApp · Rooms · Pickups · Budget
-34 invite designs for every faith
+RSVPs · Rooms · Pickups · Budget
 Made for Indian families 👇
 ```
 
@@ -213,10 +212,11 @@ Another bio, warmer:
 
 ```
 Padharo sa 🙏
-One calm place for the shaadi
-Who's coming · Which room · Who picks up whom
-Guests never need to log in 👇
+Wedding guests, rooms and pickups
+All in one calm place 👇
 ```
+
+If Instagram still says it's too long, delete the last line.
 
 Story highlights (add later): How it works · Invites · Rooms · Pickups · Budget · FAQ.
 
