@@ -140,9 +140,12 @@ Docs: https://developers.facebook.com/docs/instagram-platform/content-publishing
 
 1. In the left menu, click **Storage** → **New bucket**.
 2. Name: **social**. Turn **Public bucket** **on**. Leave everything else as is → **Save** (or **Create bucket**).
-3. In the left menu, click **Project Settings** (gear icon) → **API** (or **API Keys**).
-4. Copy the **Project URL** (looks like `https://xxxx.supabase.co`).
-5. Copy the **service_role** key (click **Reveal** first). It's secret, like the Instagram token.
+3. Get the **Project URL**: left menu **Project Settings** (gear icon) → **Data API** (or **API**). Copy the URL, which looks like `https://sztprfjtncfmftvsvpuc.supabase.co`. This goes into `SUPABASE_URL`.
+4. Get the **secret key**: **Project Settings → API Keys**.
+   - If you see a **Secret keys** section, click **Create new secret key** (name it `padharoji-social`), then copy it (`sb_secret_…`).
+   - Or, under **Legacy API keys**, copy the **service_role** key (click **Reveal**; it starts with `eyJ…`).
+   - Either one works. It goes into `SUPABASE_SERVICE_KEY`. Never use the `anon` / publishable key here.
+5. Add both in GitHub, as in part G: `SUPABASE_URL` and `SUPABASE_SERVICE_KEY`.
 
 ✅ *Done when:* the **social** bucket shows a "Public" label, and you have the Project URL and the service_role key.
 
@@ -160,8 +163,8 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 0. Stay on the **Secrets** tab and use the **Repository secrets** section. Ignore **Environment secrets**: no environment is needed, and that section is the one asking you to create one.
 1. Click **New repository secret**. Name `IG_USER_ID`, Secret = the account ID from E7 → **Add secret**.
 2. Click **New repository secret**. Name `IG_TOKEN`, Secret = the token from E6 → **Add secret**.
-3. Click **New repository secret**. Name `SUPABASE_URL`, Secret = the Project URL from F4 → **Add secret**.
-4. Click **New repository secret**. Name `SUPABASE_SERVICE_KEY`, Secret = the service_role key from F5 → **Add secret**.
+3. Click **New repository secret**. Name `SUPABASE_URL`, Secret = the Project URL from F3 → **Add secret**.
+4. Click **New repository secret**. Name `SUPABASE_SERVICE_KEY`, Secret = the secret key from F4 → **Add secret**.
 5. Open https://github.com/harsh6768/padharoji-social/actions → **Post to Instagram** → **Run workflow** → **Run workflow**.
 6. Wait about 1 minute and open the run. It should be green ✅ and end with `0 posted` (nothing is due yet).
 

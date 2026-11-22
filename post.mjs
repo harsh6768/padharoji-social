@@ -20,11 +20,14 @@ async function call(path, params = {}, method = 'POST') {
   return body
 }
 
+/** Old service_role keys are JWTs (eyJ...) and go in Authorization; new secret keys (sb_secret_...) go only in apikey. */
+export const storageAuth = (key) => (key?.startsWith('eyJ') ? { apikey: key, Authorization: `Bearer ${key}` } : { apikey: key })
+
 async function upload(file) {
   const type = file.endsWith('.mp4') ? 'video/mp4' : 'image/png'
   const res = await fetch(`${SUPABASE_URL}/storage/v1/object/${BUCKET}/${file}`, {
     method: 'POST',
-    headers: { Authorization: `Bearer ${SUPABASE_SERVICE_KEY}`, 'Content-Type': type, 'x-upsert': 'true' },
+    headers: { ...storageAuth(SUPABASE_SERVICE_KEY), 'Content-Type': type, 'x-upsert': 'true' },
     body: readFileSync(`media/${file}`),
   })
   if (!res.ok) throw new Error(`upload ${file}: ${res.status} ${await res.text()}`)
