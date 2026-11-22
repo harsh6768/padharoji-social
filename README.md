@@ -158,6 +158,7 @@ Docs: https://developers.facebook.com/docs/instagram-platform/content-publishing
 4. Get the **service_role key**: **Project Settings → API Keys → Legacy API keys** (tab or section). Click **Reveal** next to **service_role** and copy it. It starts with `eyJ…`. This goes into `SUPABASE_SERVICE_KEY`.
    - Use this legacy key, **not** a new `sb_secret_…` key. Supabase Storage rejects the new secret keys from scripts ("JWS Protected Header is invalid").
    - Never use the `anon` / publishable key here.
+   - **Why the legacy key (what happened on 22 Nov 2026):** we first saved a new `sb_secret_…` key. The setup check then failed with `JWS Protected Header is invalid`, because Supabase Storage only accepts a JWT key (the legacy service_role, `eyJ…`) from a script. To fix it, we copied the legacy **service_role** key, opened the GitHub secret `SUPABASE_SERVICE_KEY` → **Update** → pasted it → **Update secret**, and ran the setup check again.
 5. Add both in GitHub, as in part G: `SUPABASE_URL` and `SUPABASE_SERVICE_KEY`.
 
 ✅ *Done when:* the **social** bucket shows a "Public" label, and you have the Project URL and the service_role key.
