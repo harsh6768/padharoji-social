@@ -81,7 +81,10 @@ Help: https://help.instagram.com/502981923235522
 *Where: https://business.facebook.com/settings (Business settings of the **Padharoji** portfolio).*
 
 1. In the left menu, open **Accounts → Instagram accounts**.
-2. Click **Add** (or **Connect your Instagram account**) → log in as **@padharoji.co.in** → allow.
+2. Click **Add** (or **Connect your Instagram account**) → log in as **@padharoji.co.in** with its own Instagram username and password → allow.
+   - The Instagram account doesn't need to use the same email as your Facebook account. It's linked by logging in.
+   - If Instagram logs you in as your personal account, first log out at https://www.instagram.com/, then log in as padharoji.co.in.
+   - Never pick your personal Instagram account in these screens. It would be shared with the Padharoji portfolio.
 
 ✅ *Done when:* padharoji.co.in is listed under **Instagram accounts** in the Padharoji portfolio.
 
