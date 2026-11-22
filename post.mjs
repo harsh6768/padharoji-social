@@ -61,7 +61,18 @@ async function publish(item) {
   return (await call(`/${IG_USER_ID}/media_publish`, { creation_id: id })).id
 }
 
+/** Setup check: reads the account name and uploads one image, without posting anything. */
+async function check() {
+  const { username } = await call(`/${IG_USER_ID}`, { fields: 'username' }, 'GET')
+  console.log(`Instagram OK: @${username}`)
+  const url = await upload('day1/day1-logo-reveal.png')
+  const res = await fetch(url, { method: 'HEAD' })
+  if (!res.ok) throw new Error(`storage file is not public (${res.status}): is the "social" bucket public?`)
+  console.log(`Supabase OK: ${url}`)
+}
+
 async function main() {
+  if (process.env.CHECK === 'true') return check()
   let posted = 0
   for (const f of readdirSync('queue').filter((f) => f.endsWith('.json')).sort()) {
     const queue = JSON.parse(readFileSync(`queue/${f}`, 'utf8'))

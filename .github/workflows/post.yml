@@ -4,6 +4,11 @@ on:
     - cron: '0 7 * * *'   # 12:30 PM IST
     - cron: '0 15 * * *'  # 8:30 PM IST
   workflow_dispatch:
+    inputs:
+      check:
+        description: 'Only check the setup (posts nothing)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: post
@@ -22,6 +27,8 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          IG_API_HOST: ${{ secrets.IG_API_HOST }}
+          CHECK: ${{ inputs.check }}
       - name: Save what was posted
         if: always()
         run: |

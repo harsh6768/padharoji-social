@@ -179,8 +179,8 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 2. Click **New repository secret**. Name `IG_TOKEN`, Secret = the token from E6 → **Add secret**.
 3. Click **New repository secret**. Name `SUPABASE_URL`, Secret = the Project URL from F3 → **Add secret**.
 4. Click **New repository secret**. Name `SUPABASE_SERVICE_KEY`, Secret = the secret key from F4 → **Add secret**.
-5. Open https://github.com/harsh6768/padharoji-social/actions → **Post to Instagram** → **Run workflow** → **Run workflow**.
-6. Wait about 1 minute and open the run. It should be green ✅ and end with `0 posted` (nothing is due yet).
+5. Open https://github.com/harsh6768/padharoji-social/actions → **Post to Instagram** → **Run workflow** → tick **Only check the setup (posts nothing)** → **Run workflow**.
+6. Wait about 1 minute and open the run. It should be green ✅ and show `Instagram OK: @padharoji.co.in` and `Supabase OK`. Nothing is posted.
 
 ✅ *Done when:* the test run is green. Setup is finished. The first approved post goes out at its time.
 
