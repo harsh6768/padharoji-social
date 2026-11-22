@@ -156,6 +156,7 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 
 *Where: https://github.com/harsh6768/padharoji-social/settings/secrets/actions*
 
+0. Stay on the **Secrets** tab and use the **Repository secrets** section. Ignore **Environment secrets**: no environment is needed, and that section is the one asking you to create one.
 1. Click **New repository secret**. Name `IG_USER_ID`, Secret = the account ID from E7 → **Add secret**.
 2. Click **New repository secret**. Name `IG_TOKEN`, Secret = the token from E6 → **Add secret**.
 3. Click **New repository secret**. Name `SUPABASE_URL`, Secret = the Project URL from F4 → **Add secret**.
