@@ -41,7 +41,7 @@ Do the parts in order: **A → B → C → D → E → F → G**. Each part says
 6. Choose **Business** (not Creator) → **Next**.
 7. Contact details: add your support email, or tap **Don't use my contact info** → **Next**.
 8. If it asks to connect a Facebook Page, tap **Skip**.
-9. Fill in your profile: **Edit profile** → name, bio and link (the text is in the plan doc: https://claude.ai/artifact/A6FLkR2CWtqF1G55zGUmn3).
+9. Fill in your profile: see [Instagram profile](#instagram-profile) below for the exact text.
 
 ✅ *Done when:* your profile shows a **Professional dashboard** button.
 
@@ -185,6 +185,42 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 ✅ *Done when:* the test run is green. Setup is finished. The first approved post goes out at its time.
 
 ---
+
+# Instagram profile
+
+Fill these in on your phone: profile → **Edit profile**. Switch to a Business account first (part A).
+
+| Field | What to put |
+| --- | --- |
+| Profile picture | `docs/profile/profile-maroon.png` (the paisley on maroon; reads best as a small circle) |
+| Name | `Padharoji · Wedding Planner` (people can search this, 30 characters max) |
+| Username | `padharoji.co.in` |
+| Category | **App page** (Edit profile → Category) |
+| Bio | below (copy it as 4 lines) |
+| Link | `https://padharoji.co.in/?utm_source=instagram&utm_medium=bio` (Edit profile → Links → Add external link, title **Padharoji**). The ending shows Instagram visits in Google Analytics. |
+| Contact | Edit profile → Contact options → your support email |
+
+Bio (150 characters max; this one fits):
+
+```
+Your wedding guests, sorted 🪔
+RSVPs on WhatsApp · Rooms · Pickups · Budget
+34 invite designs for every faith
+Made for Indian families 👇
+```
+
+Another bio, warmer:
+
+```
+Padharo sa 🙏
+One calm place for the shaadi
+Who's coming · Which room · Who picks up whom
+Guests never need to log in 👇
+```
+
+Story highlights (add later): How it works · Invites · Rooms · Pickups · Budget · FAQ.
+
+Don't write "free" in the bio until the pricing is decided.
 
 # Every week
 
