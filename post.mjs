@@ -2,7 +2,8 @@
 // Media goes to a public Supabase Storage bucket first, because Instagram fetches it by URL.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs'
 
-const API = 'https://graph.instagram.com/v21.0'
+// System-user tokens from Meta's Unified login use graph.facebook.com; Instagram-login tokens (IGAA...) use graph.instagram.com.
+const API = `https://${process.env.IG_API_HOST || 'graph.facebook.com'}/v21.0`
 const { IG_USER_ID, IG_TOKEN, SUPABASE_URL, SUPABASE_SERVICE_KEY, DRY_RUN } = process.env
 const BUCKET = 'social'
 

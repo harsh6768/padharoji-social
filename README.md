@@ -19,8 +19,8 @@ Do the parts in order: **A → B → C → D → E → F → G**. Each part says
 | A | Make Instagram a Business account | Instagram app on your phone |
 | B | Create a Meta business portfolio | business.facebook.com |
 | C | Create the Meta app | developers.facebook.com |
-| D | Add Instagram as a tester and accept | developers.facebook.com + instagram.com |
-| E | Generate the token | developers.facebook.com |
+| D | Link Instagram to the business portfolio | business.facebook.com |
+| E | Create a configuration and generate the token | developers.facebook.com |
 | F | Create the Supabase storage folder | supabase.com |
 | G | Save 4 secrets in GitHub and test | github.com |
 
@@ -76,36 +76,36 @@ Help: https://help.instagram.com/502981923235522
 
 ---
 
-## D. Add @padharoji.co.in as an Instagram Tester and accept
+## D. Link Instagram to the business portfolio
 
-*Where: the app dashboard, then instagram.com.* Until the app is published, only "testers" can use it. That's fine, because we only post to our own account.
+*Where: https://business.facebook.com/settings (Business settings of the **Padharoji** portfolio).*
 
-1. In the left icon menu, click **Use cases** (pencil icon) → **Customize** next to the Instagram use case.
-2. In the left list, click **API setup with Unified login**.
-   - You'll see **1. Configure your app** with a "Create new configuration" button. **Skip section 1.** It's only for when other people log in.
-3. In **2. Generate access tokens**, click the blue **Roles** link (or the left menu → **App roles** → **Roles**).
-4. Click **Add People** → choose **Instagram Tester** → type **padharoji.co.in** → **Add**.
-5. On a computer, open https://www.instagram.com/accounts/manage_access/ logged in as @padharoji.co.in.
-6. Click the **Tester invites** tab → find **Padharoji Social** → **Accept**.
+1. In the left menu, open **Accounts → Instagram accounts**.
+2. Click **Add** (or **Connect your Instagram account**) → log in as **@padharoji.co.in** → allow.
 
-✅ *Done when:* back in **App roles → Roles**, padharoji.co.in shows as an Instagram Tester (not "Pending").
+✅ *Done when:* padharoji.co.in is listed under **Instagram accounts** in the Padharoji portfolio.
 
 ---
 
-## E. Generate the token
+## E. Create a configuration and generate the token
 
-*Where: the app dashboard → Use cases → Customize → API setup with Unified login.*
+*Where: the app dashboard → **Use cases** (pencil icon) → **Customize** next to the Instagram use case → **API setup with Unified login**.*
 
-1. Expand **2. Generate access tokens**.
-2. Click **Add account** → log in as **@padharoji.co.in** → allow every permission it asks for (it must include **instagram_business_basic** and **instagram_business_content_publish**).
-3. The account now shows in the list with a long number under or next to it. That's the **Instagram user ID**. Copy it somewhere temporary.
-4. Click **Generate token** next to the account → tick "I understand" if asked → click **Copy**. The token is a long text starting with something like `IGAA…`.
-5. Keep both values for part G. **Never** paste the token into chat, email, a doc or a file. It goes only into GitHub secrets.
-6. Leave the app in **Development** mode. No app review is needed to post to your own account.
+This makes a **system-user token that never expires**, so there's no renewal later.
 
-✅ *Done when:* you have the **user ID** (a number) and the **token** (long text) copied.
+1. In **1. Configure your app**, click **Create new configuration**.
+2. Name: **Padharoji posting**. Keep Login variation **General**, Access token **System-user access token**, Expiration **Never** → **Next**.
+3. **Assets:** select the Instagram account **padharoji.co.in**. The ad account is optional, so skip it.
+   - Not listed? Finish part D, then refresh.
+4. **Permissions:** keep **instagram_basic** and **instagram_content_publish** ticked. The ads, messages and comments ones aren't needed and can be unticked → **Create**.
+5. Back on the page, select **Padharoji posting** in step 1's configuration box.
+6. Expand **2. Generate access tokens** → **Generate token** next to padharoji.co.in → **Copy**.
+7. Also copy the **Instagram account ID** (the long number shown with the account).
+8. **Never** paste the token into chat, email, a doc or a file. It goes only into GitHub secrets (part G).
 
-Docs: https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/
+✅ *Done when:* you have the **account ID** (a number) and the **token** (long text) copied.
+
+Docs: https://developers.facebook.com/docs/instagram-platform/content-publishing/
 
 ---
 
@@ -129,8 +129,8 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 
 *Where: https://github.com/harsh6768/padharoji-social/settings/secrets/actions*
 
-1. Click **New repository secret**. Name `IG_USER_ID`, Secret = the user ID from E3 → **Add secret**.
-2. Click **New repository secret**. Name `IG_TOKEN`, Secret = the token from E4 → **Add secret**.
+1. Click **New repository secret**. Name `IG_USER_ID`, Secret = the account ID from E7 → **Add secret**.
+2. Click **New repository secret**. Name `IG_TOKEN`, Secret = the token from E6 → **Add secret**.
 3. Click **New repository secret**. Name `SUPABASE_URL`, Secret = the Project URL from F4 → **Add secret**.
 4. Click **New repository secret**. Name `SUPABASE_SERVICE_KEY`, Secret = the service_role key from F5 → **Add secret**.
 5. Open https://github.com/harsh6768/padharoji-social/actions → **Post to Instagram** → **Run workflow** → **Run workflow**.
@@ -147,15 +147,11 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 3. To stop one post: change its status back to `preview` before its time.
 4. To pause everything: **Actions → Post to Instagram → ⋯ → Disable workflow**. Enable it again the same way.
 
-# Every 50 days: renew the token
+# The token
 
-The Instagram token lasts 60 days.
+The system-user token from part E never expires. If it stops working (for example, someone removed the app's access), repeat **E5 to E6** and update the `IG_TOKEN` secret (**Update** → paste → **Update secret**).
 
-1. Put a calendar reminder for 50 days after part E.
-2. Repeat **E1 to E4** to get a new token.
-3. Open the GitHub secrets page → `IG_TOKEN` → **Update** → paste the new token → **Update secret**.
-
-Docs: https://developers.facebook.com/docs/instagram-platform/reference/refresh_access_token/
+If you ever use an Instagram-login token instead (it starts with `IGAA` and lasts 60 days), also add a secret `IG_API_HOST` = `graph.instagram.com`.
 
 # If a run fails
 
@@ -163,7 +159,7 @@ GitHub emails you. Open the failed run in **Actions** and read the last red line
 
 | Message contains | What to do |
 | --- | --- |
-| `OAuthException` or `access token` | The token has expired or is wrong. Renew it (see above). |
+| `OAuthException` or `access token` | The token is wrong or was revoked. Make a new one (see "The token"). |
 | `upload ... 4xx` | Check `SUPABASE_URL` and `SUPABASE_SERVICE_KEY`, and that the `social` bucket is public. |
 | `failed to process` | Instagram rejected the video. Check it's an H.264 MP4 in 9:16, at least 3 seconds long. |
 
