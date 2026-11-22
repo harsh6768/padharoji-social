@@ -28,6 +28,9 @@ Do the parts in order: **A → B → C → D → E → F → G**. Each part says
 
 ## A. Make the Instagram account a Business account
 
+> **Why:** Instagram lets only Professional (Business or Creator) accounts post through its API. Personal accounts can't be automated.
+
+
 *Where: the Instagram app on your phone, logged in as @padharoji.co.in.*
 
 1. Tap your **profile picture** (bottom right).
@@ -48,6 +51,9 @@ Help: https://help.instagram.com/502981923235522
 
 ## B. Create a Meta business portfolio
 
+> **Why:** Meta now requires every app that uses the Instagram API to belong to a business portfolio. It's Meta's way of knowing which business owns the app and the accounts.
+
+
 *Where: https://business.facebook.com/, logged in with your Facebook account.* Meta requires one for the Instagram API. It's free.
 
 1. Click **Create a business portfolio** (or **Create account**).
@@ -61,6 +67,9 @@ Help: https://help.instagram.com/502981923235522
 ---
 
 ## C. Create the Meta app
+
+> **Why:** The posting job talks to Instagram through a Meta "app". The app is what holds the permission to publish and gives out the token.
+
 
 *Where: https://developers.facebook.com/apps/*
 
@@ -78,6 +87,9 @@ Help: https://help.instagram.com/502981923235522
 
 ## D. Link Instagram to the business portfolio
 
+> **Why:** The token in part E can only reach accounts that are in the portfolio. If @padharoji.co.in isn't linked, it won't show up in the token screen, and only your personal account appears.
+
+
 *Where: https://business.facebook.com/settings (Business settings of the **Padharoji** portfolio).*
 
 1. In the left menu, open **Accounts → Instagram accounts**.
@@ -91,6 +103,9 @@ Help: https://help.instagram.com/502981923235522
 ---
 
 ## E. Create a configuration and generate the token
+
+> **Why:** The configuration tells Meta what kind of access we want: a system-user token that never expires, with permission to publish. The token is the "password" the job uses to post.
+
 
 *Where: the app dashboard → **Use cases** (pencil icon) → **Customize** next to the Instagram use case → **API setup with Unified login**.*
 
@@ -116,6 +131,9 @@ Docs: https://developers.facebook.com/docs/instagram-platform/content-publishing
 
 ## F. Create the Supabase storage folder
 
+> **Why:** Instagram doesn't accept uploaded files. It downloads each image and video from a public web link, so the job first puts them in a public folder.
+
+
 *Where: https://supabase.com/dashboard → the **weddingstay** project.* Instagram downloads each image and video from a public link, so the job uploads them here first.
 
 1. In the left menu, click **Storage** → **New bucket**.
@@ -131,6 +149,9 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 ---
 
 ## G. Save the 4 secrets in GitHub and test
+
+> **Why:** GitHub secrets keep the token and keys hidden. Only the posting job can read them, and nobody can see them again after saving, not even you.
+
 
 *Where: https://github.com/harsh6768/padharoji-social/settings/secrets/actions*
 
