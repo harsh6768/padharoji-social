@@ -193,6 +193,18 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 3. To stop one post: change its status back to `preview` before its time.
 4. To pause everything: **Actions → Post to Instagram → ⋯ → Disable workflow**. Enable it again the same way.
 
+# Music on Reels
+
+Instagram's API can't add songs from Instagram's music library, and it can't add or change a song after a Reel is posted. So the job mixes music into the video itself, just before posting.
+
+- Tracks live in `music/` (MP3). List each one in `music/README.md` with where it came from.
+- Each Reel gets the next track by date, so two days in a row never share a track.
+- To choose a track for one Reel, add `"music": "shehnai-soft.mp3"` to it in the queue. For no music, add `"music": "none"`.
+- No files in `music/`? Reels post silent, as before.
+- Free places for tracks you may use for a business: Pixabay Music (pixabay.com/music), Mixkit (mixkit.co/free-stock-music), and Free Music Archive (CC0 or CC BY only, never "NC"). Not the YouTube Audio Library, and never Bollywood songs.
+- To add tracks: github.com/harsh6768/padharoji-social → **Add file** → **Upload files** → drop them into `music/` → **Commit changes**.
+- Want a trending song on a Reel? Set that Reel to `preview` so it isn't auto-posted, and post it by hand from the Instagram app with the song.
+
 # The token
 
 The system-user token from part E never expires. If it stops working (for example, someone removed the app's access), repeat **E5 to E6** and update the `IG_TOKEN` secret (**Update** → paste → **Update secret**).
@@ -207,6 +219,7 @@ GitHub emails you. Open the failed run in **Actions** and read the last red line
 | --- | --- |
 | `OAuthException` or `access token` | The token is wrong or was revoked. Make a new one (see "The token"). |
 | `upload ... 4xx` | Check `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (must be the legacy service_role key, `eyJ…`), and that the `social` bucket is public. |
+| `ffmpeg` | A music file is broken. Replace it, or set `"music": "none"` on that Reel. |
 | `failed to process` | Instagram rejected the video. Check it's an H.264 MP4 in 9:16, at least 3 seconds long. |
 
 After fixing it, click **Re-run jobs**. Posts already published stay `posted` and won't be posted again.

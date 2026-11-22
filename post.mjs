@@ -1,6 +1,8 @@
 // Posts approved, due items from queue/*.json to Instagram, then marks them "posted".
 // Media goes to a public Supabase Storage bucket first, because Instagram fetches it by URL.
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdtempSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { tmpdir } from 'node:os'
 
 // System-user tokens from Meta's Unified login use graph.facebook.com; Instagram-login tokens (IGAA...) use graph.instagram.com.
 const API = `https://${process.env.IG_API_HOST || 'graph.facebook.com'}/v21.0`
@@ -23,12 +25,30 @@ async function call(path, params = {}, method = 'POST') {
 /** Storage wants the legacy service_role key (a JWT, eyJ...) in both headers. New sb_secret_ keys are rejected. */
 export const storageAuth = (key) => ({ apikey: key, Authorization: `Bearer ${key}` })
 
-async function upload(file) {
+/** Music tracks in music/, sorted. Reels get one mixed in, because the API can't add Instagram's own songs. */
+export const tracks = (dir = 'music') => (existsSync(dir) ? readdirSync(dir).filter((f) => /\.(mp3|m4a|wav)$/i.test(f)).sort() : [])
+
+/** "none" = silent; a file name = that track; otherwise rotate by date, so two days in a row never share a track. */
+export function pickTrack(item, list) {
+  if (item.type !== 'reel' || item.music === 'none' || !list.length) return null
+  if (item.music) return item.music
+  return list[Math.floor(Date.parse(item.date) / 864e5) % list.length]
+}
+
+/** Mixes a track under a silent video: trimmed to the video's length, fade in 0.5s, fade out 1.5s. Returns the new file's path. */
+export function withMusic(video, track, out = `${mkdtempSync(`${tmpdir()}/reel-`)}/reel.mp4`) {
+  const len = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video]).toString())
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', video, '-i', track, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+    '-af', `afade=t=in:d=0.5,afade=t=out:st=${Math.max(0, len - 1.5)}:d=1.5`, '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-t', String(len), out])
+  return out
+}
+
+async function upload(file, local = `media/${file}`) {
   const type = file.endsWith('.mp4') ? 'video/mp4' : 'image/png'
   const res = await fetch(`${SUPABASE_URL}/storage/v1/object/${BUCKET}/${file}`, {
     method: 'POST',
     headers: { ...storageAuth(SUPABASE_SERVICE_KEY), 'Content-Type': type, 'x-upsert': 'true' },
-    body: readFileSync(`media/${file}`),
+    body: readFileSync(local),
   })
   if (!res.ok) throw new Error(`upload ${file}: ${res.status} ${await res.text()}`)
   return `${SUPABASE_URL}/storage/v1/object/public/${BUCKET}/${file}`
@@ -45,7 +65,11 @@ async function waitReady(id) {
 }
 
 async function publish(item) {
-  const urls = await Promise.all(item.files.map(upload))
+  const track = pickTrack(item, tracks())
+  if (track) console.log(`  music: ${track}`)
+  const urls = track
+    ? [await upload(item.files[0], withMusic(`media/${item.files[0]}`, `music/${track}`))]
+    : await Promise.all(item.files.map((f) => upload(f)))
   const me = `/${IG_USER_ID}/media`
   let id
   if (item.type === 'image') id = (await call(me, { image_url: urls[0], caption: item.caption })).id
