@@ -1,10 +1,10 @@
 # padharoji-social
 
-Posts Padharoji's Instagram (@padharoji.co.in) automatically. Now: one post a day for the first week (24-30 Nov), then every other day.
+Posts Padharoji's Instagram (@padharoji.co.in) automatically. The schedule is planned week by week. Posts on hold have status `preview`.
 
 - `queue/*.json`: one file per week. Each post has a date, a time (IST), a type (`image`, `carousel`, `reel`), its files in `media/`, a caption and a status.
 - Status: `preview` (waiting for Harsh's OK) → `approved` (will post at its time) → `posted` (set by the job).
-- `.github/workflows/post.yml` runs every hour (GitHub often starts scheduled runs late, sometimes by hours, so an hourly check keeps posts close to their time). All posts are set for 8:30 PM IST for now. It posts every approved item that is due and saves the new status back to the repo.
+- `.github/workflows/post.yml` runs every hour (GitHub often starts scheduled runs late, sometimes by hours, so an hourly check keeps posts close to their time). It runs at minute :30 UTC, which is on the hour in IST, so a post set for 20:00 goes out soon after 8 PM. It posts every approved item that is due and saves the new status back to the repo.
 - If something fails, the run stops and GitHub emails you. A post is marked `posted` only after Instagram confirms it, so nothing is ever posted twice.
 - Tests: `node --test`
 
@@ -238,6 +238,7 @@ Don't write "free" in the bio until the pricing is decided.
 Instagram's API can't add songs from Instagram's music library, and it can't add or change a song after a Reel is posted. So the job mixes music into the video itself, just before posting.
 
 - Tracks live in `music/` (MP3). List each one in `music/README.md` with where it came from.
+- A Reel that already has its own sound (for example a voiceover) uses `"music": "none"` so nothing is mixed over it.
 - Each Reel gets the next track by date, so two days in a row never share a track.
 - To choose a track for one Reel, add `"music": "shehnai-soft.mp3"` to it in the queue. For no music, add `"music": "none"`.
 - No files in `music/`? Reels post silent, as before.
