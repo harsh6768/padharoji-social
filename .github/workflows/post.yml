@@ -1,8 +1,7 @@
 name: Post to Instagram
 on:
   schedule:
-    - cron: '0 7 * * *'   # 12:30 PM IST
-    - cron: '0 15 * * *'  # 8:30 PM IST
+    - cron: '17 * * * *'  # every hour: GitHub often starts scheduled runs hours late, so checking hourly keeps posts close to their time
   workflow_dispatch:
     inputs:
       check:
