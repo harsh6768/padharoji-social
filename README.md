@@ -4,7 +4,7 @@ Posts Padharoji's Instagram (@padharoji.co.in) automatically. The schedule is pl
 
 - `queue/*.json`: one file per week. Each post has a date, a time (IST), a type (`image`, `carousel`, `reel`), its files in `media/`, a caption and a status.
 - Status: `preview` (waiting for Harsh's OK) → `approved` (will post at its time) → `posted` (set by the job).
-- `.github/workflows/post.yml` runs every hour (GitHub often starts scheduled runs late, sometimes by hours, so an hourly check keeps posts close to their time). It runs at minute :30 UTC, which is on the hour in IST, so a post set for 20:00 goes out soon after 8 PM. It posts every approved item that is due and saves the new status back to the repo.
+- `.github/workflows/post.yml` runs every hour (GitHub often starts scheduled runs late, sometimes by hours, so an hourly check keeps posts close to their time). It runs every 30 minutes, on the hour and half hour in IST, so a post set for 19:30 goes out soon after 7:30 PM. Use times ending in :00 or :30. It posts every approved item that is due and saves the new status back to the repo.
 - If something fails, the run stops and GitHub emails you. A post is marked `posted` only after Instagram confirms it, so nothing is ever posted twice.
 - Tests: `node --test`
 
@@ -269,4 +269,4 @@ After fixing it, click **Re-run jobs**. Posts already published stay `posted` an
 
 - Instagram allows up to 100 API posts per 24 hours. We use 2.
 - The API can't add Instagram library music, collabs or product tags. Do those by hand in the app.
-- Scheduled GitHub runs can start late. On 23 Nov the 8:30 PM run started at 12:24 AM, so the job now checks every hour. A post can still go out up to about an hour after its time.
+- Scheduled GitHub runs can start late. On 23 Nov the 8:30 PM run started at 12:24 AM, so the job now checks every 30 minutes. A post can still go out a little after its time.
