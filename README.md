@@ -188,20 +188,99 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 
 ## H. Also post to the Facebook Page
 
-> **Why:** many parents and relatives who plan Indian weddings use Facebook more than Instagram. Every post goes to the Page too: same photos, Reels and captions, right after Instagram. A Facebook failure is logged on the post (`fbError` in the queue) and never stops Instagram posting.
+> **Why:** many parents and relatives who plan Indian weddings use Facebook more than Instagram. Every post goes to the Page too: same photos, Reels and captions, right after Instagram. A Facebook failure is logged on the post (`fbError` in the queue) and never stops Instagram posting. Without the two secrets from H5, the job simply skips Facebook.
 
-*Where: Meta Business Settings, https://business.facebook.com/latest/settings/pages/?business_id=1157677683305888*
+What we have (25 Nov 2026):
 
-1. **Accounts → Pages:** the Page **Padharoji** (ID `1490798000785134`) is listed. If not, **Add → Create a new Facebook Page**.
-2. **Accounts → Instagram accounts → padharoji.co.in → Connected assets:** connect the Padharoji Page.
-3. **Users → System users →** our posting user **→ Assign assets → Pages → Padharoji →** turn on **Content** (or Full control) **→ Save**.
-4. Same screen: **Generate token →** app **Padharoji Social**, expiry **Never**, tick `pages_show_list`, `pages_manage_posts`, `pages_read_engagement` → **Generate**. Copy it. Don't paste it in chat.
-5. GitHub secrets (same page as part G): **New repository secret** `FB_TOKEN` = that token. **New repository secret** `FB_PAGE_ID` = `1490798000785134`.
-6. Run the workflow with **Only check the setup** ticked. The log should now also show `Facebook Page OK: Padharoji`.
+| Thing | Value |
+| --- | --- |
+| Business portfolio | Padharoji, ID `1157677683305888` |
+| Facebook Page | Padharoji, ID `1490798000785134` |
+| System user | `padharoji`, ID `61596979289051`, Admin |
+| App | Padharoji Social |
 
-7. Once, to copy posts already on Instagram to the Page: **Run workflow** → in **Copy old posts to the Facebook Page** type `all` (or a number, like `1` for just the next one) → **Run workflow**. It posts them oldest first and saves each one's `fbId`, so running it again never posts twice. Posts made by hand in the Instagram app (not in `queue/`) are not copied; share those from the Instagram app instead. The order comes from `fbOrder` on each post (lowest first). A post with `fbOrder` goes to Facebook even if Instagram hasn't posted it yet; Instagram then posts it at its time and skips Facebook. `"fb": false` keeps a post off Facebook.
+### H1. Create the Facebook Page
 
-✅ *Done when:* the check run shows `Facebook Page OK`. Without these two secrets the job simply skips Facebook.
+*Where: https://business.facebook.com/latest/settings/pages/?business_id=1157677683305888 (Business Settings → Accounts → Pages)*
+
+The Instagram setup (parts A to G) does **not** make a Page: the business portfolio is not a Page. On 25 Nov the list was empty:
+
+![Business Settings → Pages: No Pages added](docs/images/h1-no-pages-yet.png)
+
+1. Click **Add → Create a new Facebook Page**.
+2. Name **Padharoji**. Category **Wedding planning service**.
+3. Bio (101 characters max), the one that matches Instagram:
+   ```
+   Your wedding guests, sorted 🪔 RSVPs, hotel rooms, pickups and budget, made for Indian families.
+   ```
+4. Website `https://padharoji.co.in` (type it by hand). Username `padharoji.co.in` if free. Profile picture `docs/profile/profile-maroon.png`.
+5. Copy the **Page ID**, the number shown under the Page name in the Pages list.
+
+✅ *Done when:* the Pages list shows Padharoji.
+
+### H2. Connect the Page to Instagram
+
+*Where: Business Settings → Accounts → Instagram accounts → padharoji.co.in → Connected assets*
+
+1. Connect the **Padharoji** Page.
+
+### H3. Give the system user the Page
+
+*Where: Business Settings → Users → System users → **padharoji***
+
+The system user is the "robot" account the posting job acts as. Meta made it during part E.
+
+1. Click the **⋯** button → **Assign assets**.
+2. Left column **Facebook Pages** → tick **Padharoji**. It says "Missing permissions" until you switch one on.
+3. Right column: switch on **Content** (this is what lets us post) and **Insights**. Leave Messages and Ads off → **Assign assets**.
+
+   ![Assign assets: Facebook Pages → Padharoji → switch on Content](docs/images/h3-assign-page-content.png)
+
+✅ *Done when:* the system user shows the Page under **Facebook Pages** with Content access:
+
+![System user padharoji with the Padharoji Page assigned](docs/images/h3-system-user-has-page.png)
+
+### H4. Give the system user the app, and the app Page access
+
+Two things must be true before **Generate token** works. If either is missing, Meta says **"Assign an app role to the system user, or select another app to continue"**, or the `pages_…` permissions are missing from the list.
+
+1. **The system user needs a role on the app.** Business Settings → **Accounts → Apps**:
+   - Padharoji Social listed? Click it → **Assign people** → tick **padharoji** → **Full control** (or Develop app) → **Assign**.
+   - Not listed? **Add → Connect an app ID**, paste the App ID (the ~15-digit number at the top of the app dashboard on developers.facebook.com), then do the step above.
+   - Check: the system user's **Installed apps** tab now lists Padharoji Social.
+2. **The app needs Page access.** https://developers.facebook.com/apps → **Padharoji Social** → **Use cases → Add use case → Manage everything on your Page → Add**. If it asks to **Customize**, make sure `pages_show_list`, `pages_manage_posts` and `pages_read_engagement` are added.
+
+### H5. Generate the Facebook token and save the secrets
+
+*Where: Business Settings → Users → System users → padharoji → **Generate token***
+
+1. App **Padharoji Social**, expiry **Never** → **Next**.
+2. Permissions: type `pages` in the search box. Tick everything we may need later, so we don't have to make a new token (our own Page and app, so no Meta review needed). Skip any that aren't listed; only the first three are needed today:
+   - Posting: `pages_show_list`, `pages_manage_posts`, `pages_read_engagement`
+   - Comments: `pages_read_user_content`, `pages_manage_engagement`
+   - Reports: `read_insights`
+   - Comment alerts: `pages_manage_metadata`
+   - Instagram, so one token can do both later: `instagram_basic`, `instagram_content_publish`, `instagram_manage_comments`, `instagram_manage_insights`
+   - `business_management`
+   - **Leave off** anything for ads (`ads_…`) or messages (`pages_messaging`).
+3. **Generate token** → **Copy**. It starts with `EAA`. Never paste it in chat, email or a file.
+4. GitHub (same page as part G) → **New repository secret**:
+   - `FB_TOKEN` = the token
+   - `FB_PAGE_ID` = `1490798000785134`
+5. Actions → **Post to Instagram** → **Run workflow** → tick **Only check the setup** → **Run workflow**. The log should show `Facebook Page OK: Padharoji`.
+
+✅ *Done when:* the check run shows `Facebook Page OK`.
+
+> The job reads the Page's own token with `FB_TOKEN` on every run, so nothing else needs saving. Your Instagram token (`IG_TOKEN`) keeps working as it is.
+
+### H6. Copy older posts to the Page (catch-up)
+
+Actions → **Post to Instagram** → **Run workflow** → in **Copy old posts to the Facebook Page** type a number (`1` = just the next one) or `all` → **Run workflow**.
+
+- Order comes from `fbOrder` on each post in `queue/` (lowest first). Harsh's order on 25 Nov: 1 logo post, 2 launch video (posted by hand on Instagram, added to the queue only for Facebook), 3 app tour Reel with Harsh's voiceover, 4 founder post. The speed Reel has `"fb": false`, so it stays off Facebook.
+- A post with `fbOrder` goes to Facebook even if Instagram hasn't posted it yet; Instagram then posts it at its time and skips Facebook.
+- Each copied post gets an `fbId`, so running it again never posts twice.
+- Posts made by hand in the Instagram app that aren't in `queue/` can't be copied. Use **Share to Facebook** in the Instagram app for those.
 
 How each type goes to Facebook: an image is a photo post, a carousel is one multi-photo post, a Reel is a Facebook Reel. Facebook's ID is saved on the post as `fbId`.
 
