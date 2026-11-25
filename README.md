@@ -264,7 +264,9 @@ Two things must be true before **Generate token** works. If either is missing, M
    - `business_management`
    - **Leave off** anything for ads (`ads_…`) or messages (`pages_messaging`).
 3. **Generate token** → **Copy**. It starts with `EAA`. Never paste it in chat, email or a file.
-4. GitHub (same page as part G) → **New repository secret**:
+4. GitHub, in the **padharoji-social** repo (same page as part G): https://github.com/harsh6768/padharoji-social/settings/secrets/actions → **New repository secret**.
+   > ⚠️ **Not the weddingstay repo.** On 25 Nov the secrets were first added to weddingstay by mistake, and the job saw them as empty. Check the address bar says `padharoji-social`, and that they land under **Repository secrets** (not Environment secrets or Variables), next to `IG_TOKEN`. Then you can delete the copies from weddingstay.
+
    - `FB_TOKEN` = the token
    - `FB_PAGE_ID` = `1490798000785134`
 5. Actions → **Post to Instagram** → **Run workflow** → tick **Only check the setup** → **Run workflow**. The log should show `Facebook Page OK: Padharoji`.
@@ -361,6 +363,7 @@ GitHub emails you. Open the failed run in **Actions** and read the last red line
 | `OAuthException` or `access token` | The token is wrong or was revoked. Make a new one (see "The token"). |
 | `upload ... 4xx` | Check `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (must be the legacy service_role key, `eyJ…`), and that the `social` bucket is public. |
 | `ffmpeg` | A music file is broken. Replace it, or set `"music": "none"` on that Reel. |
+| `add the FB_PAGE_ID and FB_TOKEN secrets first`, or the check shows no `Facebook Page OK` line | The secrets aren't in this repo. They must be **Repository secrets** in padharoji-social (not weddingstay), named exactly `FB_PAGE_ID` and `FB_TOKEN`. |
 | `facebook failed` | Instagram still posted. Check `FB_TOKEN` (step H4) and that the system user has the Page (H3). That post won't be re-sent to Facebook; share it by hand from the Instagram app if you want it there. |
 | `failed to process` | Instagram rejected the video. Check it's an H.264 MP4 in 9:16, at least 3 seconds long. |
 
