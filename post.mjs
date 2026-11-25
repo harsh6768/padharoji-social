@@ -142,11 +142,13 @@ async function check() {
 }
 
 /** One-time catch-up: copies posts already on Instagram to the Facebook Page. Safe to run again: it skips posts that have an fbId. */
-async function backfill() {
+async function backfill(limit = Infinity) {
+  let done = 0
   if (!FB_PAGE_ID || !FB_TOKEN) throw new Error('add the FB_PAGE_ID and FB_TOKEN secrets first (README part H)')
   for (const f of readdirSync('queue').filter((f) => f.endsWith('.json')).sort()) {
     const queue = JSON.parse(readFileSync(`queue/${f}`, 'utf8'))
     for (const item of needsFacebook(queue)) {
+      if (done++ >= limit) return
       console.log(`${DRY_RUN ? '[dry run] ' : ''}to facebook: ${item.date} ${item.time_ist} ${item.type}: ${item.files.join(', ')}`)
       if (DRY_RUN) continue
       item.fbId = await publishFacebook(item, await mediaUrls(item)) // here a failure stops the run, so nothing is skipped silently
@@ -158,7 +160,8 @@ async function backfill() {
 
 async function main() {
   if (process.env.CHECK === 'true') return check()
-  if (process.env.BACKFILL === 'true') return backfill()
+  if (process.env.BACKFILL === 'all') return backfill()
+  if (Number(process.env.BACKFILL) > 0) return backfill(Number(process.env.BACKFILL))
   let posted = 0
   for (const f of readdirSync('queue').filter((f) => f.endsWith('.json')).sort()) {
     const queue = JSON.parse(readFileSync(`queue/${f}`, 'utf8'))

@@ -9,9 +9,9 @@ on:
         type: boolean
         default: false
       backfill:
-        description: 'Copy posts already on Instagram to the Facebook Page (once)'
-        type: boolean
-        default: false
+        description: 'Copy old posts to the Facebook Page: how many, next in order (a number, or all). 0 = none'
+        type: string
+        default: '0'
 permissions:
   contents: write
 concurrency: post
