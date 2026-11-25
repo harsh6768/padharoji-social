@@ -48,4 +48,6 @@ test('catch-up copies only Instagram posts missing on Facebook, oldest first', (
     { date: '2026-11-22', time_ist: '10:00', status: 'approved' },
   ]
   assert.deepEqual(needsFacebook(q).map((i) => i.date), ['2026-11-23', '2026-11-25'])
+  q[0].fbOrder = 1
+  assert.deepEqual(needsFacebook(q).map((i) => i.date), ['2026-11-25', '2026-11-23'])
 })

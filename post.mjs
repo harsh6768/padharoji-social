@@ -74,8 +74,9 @@ async function mediaUrls(item) {
     : Promise.all(item.files.map((f) => upload(f)))
 }
 
-/** Posts already on Instagram but not yet on Facebook, oldest first. */
-export const needsFacebook = (queue) => queue.filter((i) => i.status === 'posted' && !i.fbId).sort((a, b) => istTime(a.date, a.time_ist) - istTime(b.date, b.time_ist))
+/** Posts already on Instagram but not yet on Facebook: by fbOrder if set (Harsh's pick for the Page), then oldest first. */
+export const needsFacebook = (queue) => queue.filter((i) => i.status === 'posted' && !i.fbId)
+  .sort((a, b) => (a.fbOrder ?? 1e9) - (b.fbOrder ?? 1e9) || istTime(a.date, a.time_ist) - istTime(b.date, b.time_ist))
 
 async function publish(item) {
   const urls = await mediaUrls(item)

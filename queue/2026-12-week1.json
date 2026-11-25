@@ -10,7 +10,21 @@
   "status": "posted",
   "note": "Live test post at Harsh's ask (was 1 Dec 12:30)",
   "mediaId": "18079362167727941",
-  "postedAt": "2026-11-22T20:55:15.285Z"
+  "postedAt": "2026-11-22T20:55:15.285Z",
+  "fbOrder": 1
+ },
+ {
+  "date": "2026-11-23",
+  "time_ist": "14:30",
+  "type": "reel",
+  "files": [
+   "launch-video/padharoji-launch-final-v4.mp4"
+  ],
+  "caption": "Meet Padharoji 🙏\n\nI'm Harsh, and I built Padharoji for every family planning a big Indian wedding: guest lists, RSVPs, hotel rooms and pickups, all in one calm place. No more chasing relatives on WhatsApp.\n\nIt's free to use. Try it at padharoji.co.in\n\n#Padharoji #IndianWedding #WeddingPlanning #ShaadiSeason #BigFatIndianWedding #MadeInIndia",
+  "status": "posted",
+  "music": "none",
+  "note": "Harsh's launch video, posted by hand on Instagram; here only so it also goes to Facebook",
+  "fbOrder": 2
  },
  {
   "date": "2026-11-24",
@@ -22,7 +36,8 @@
   "caption": "Why Padharoji? 🙏\n\nEvery Indian wedding runs on love, and on a hundred phone calls. Who's coming, which room, which train, who goes to the station.\n\nI built Padharoji so families can spend those days together, not on the phone. One link per family, and every answer in one calm place.\n\nIf it helps your family's wedding, that's all I hoped for. Padharo sa 🪔\n\n– Harsh\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
   "status": "posted",
   "mediaId": "18002298438013803",
-  "postedAt": "2026-11-24T15:24:52.355Z"
+  "postedAt": "2026-11-24T15:24:52.355Z",
+  "fbOrder": 4
  },
  {
   "date": "2026-11-25",
@@ -36,7 +51,8 @@
   "music": "none",
   "note": "Tech update: speed work, Harsh's voiceover",
   "mediaId": "18143789134619908",
-  "postedAt": "2026-11-25T03:03:12.174Z"
+  "postedAt": "2026-11-25T03:03:12.174Z",
+  "fbOrder": 3
  },
  {
   "date": "2026-11-25",
