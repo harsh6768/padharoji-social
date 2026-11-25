@@ -1,4 +1,4 @@
-// Posts approved, due items from queue/*.json to Instagram, then marks them "posted".
+// Posts approved, due items from queue/*.json to Instagram (and the Facebook Page, when FB_PAGE_ID is set), then marks them "posted".
 // Media goes to a public Supabase Storage bucket first, because Instagram fetches it by URL.
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdtempSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
@@ -6,16 +6,17 @@ import { tmpdir } from 'node:os'
 
 // System-user tokens from Meta's Unified login use graph.facebook.com; Instagram-login tokens (IGAA...) use graph.instagram.com.
 const API = `https://${process.env.IG_API_HOST || 'graph.facebook.com'}/v21.0`
-const { IG_USER_ID, IG_TOKEN, SUPABASE_URL, SUPABASE_SERVICE_KEY, DRY_RUN } = process.env
+const { IG_USER_ID, IG_TOKEN, SUPABASE_URL, SUPABASE_SERVICE_KEY, DRY_RUN, FB_PAGE_ID, FB_TOKEN } = process.env
+const FB = 'https://graph.facebook.com/v21.0'
 const BUCKET = 'social'
 
 /** "2026-12-01" + "12:30" in IST, as a Date. */
 export const istTime = (date, time) => new Date(`${date}T${time}:00+05:30`)
 export const isDue = (item, now = new Date()) => item.status === 'approved' && istTime(item.date, item.time_ist) <= now
 
-async function call(path, params = {}, method = 'POST') {
-  const url = new URL(API + path)
-  for (const [k, v] of Object.entries({ ...params, access_token: IG_TOKEN })) url.searchParams.set(k, v)
+async function call(path, params = {}, method = 'POST', base = API, token = IG_TOKEN) {
+  const url = new URL(base + path)
+  for (const [k, v] of Object.entries({ ...params, access_token: token })) url.searchParams.set(k, v)
   const res = await fetch(url, { method })
   const body = await res.json()
   if (!res.ok || body.error) throw new Error(`${path}: ${JSON.stringify(body.error ?? body)}`)
@@ -82,7 +83,39 @@ async function publish(item) {
     id = (await call(me, { media_type: 'CAROUSEL', children: children.join(','), caption: item.caption })).id
     await waitReady(id)
   } else throw new Error(`unknown type ${item.type}`)
-  return (await call(`/${IG_USER_ID}/media_publish`, { creation_id: id })).id
+  return { id: (await call(`/${IG_USER_ID}/media_publish`, { creation_id: id })).id, urls }
+}
+
+/** Facebook API calls a page post makes, in order. Pure, so the test can check it without posting. */
+export function fbSteps(item, urls, page) {
+  if (item.type === 'image') return [[`/${page}/photos`, { url: urls[0], caption: item.caption }]]
+  if (item.type === 'carousel') return [ // a multi-photo post: upload each photo unpublished, then one feed post with all of them
+    ...urls.map((u) => [`/${page}/photos`, { url: u, published: 'false' }]),
+    [`/${page}/feed`, { message: item.caption }],
+  ]
+  if (item.type === 'reel') return [[`/${page}/video_reels`, { upload_phase: 'start' }]]
+  throw new Error(`unknown type ${item.type}`)
+}
+
+/** Posts the same media and caption to the Facebook Page. Uses the Page's own token, read with the system-user token. */
+async function publishFacebook(item, urls) {
+  const { access_token: pageToken } = await call(`/${FB_PAGE_ID}`, { fields: 'access_token' }, 'GET', FB, FB_TOKEN)
+  const fb = (path, params) => call(path, params, 'POST', FB, pageToken)
+  const steps = fbSteps(item, urls, FB_PAGE_ID)
+  if (item.type === 'image') return (await fb(...steps[0])).post_id
+  if (item.type === 'carousel') {
+    const ids = []
+    for (const s of steps.slice(0, -1)) ids.push((await fb(...s)).id)
+    const [path, params] = steps.at(-1)
+    ids.forEach((id, i) => { params[`attached_media[${i}]`] = JSON.stringify({ media_fbid: id }) })
+    return (await fb(path, params)).id
+  }
+  // Reel: start, let Facebook fetch the file from Supabase, then publish.
+  const { video_id } = await fb(...steps[0])
+  const res = await fetch(`https://rupload.facebook.com/video-upload/v21.0/${video_id}`, { method: 'POST', headers: { Authorization: `OAuth ${pageToken}`, file_url: urls[0] } })
+  if (!res.ok) throw new Error(`reel upload: ${res.status} ${await res.text()}`)
+  await fb(`/${FB_PAGE_ID}/video_reels`, { upload_phase: 'finish', video_id, video_state: 'PUBLISHED', description: item.caption })
+  return video_id
 }
 
 /** Setup check: reads the account name and uploads one image, without posting anything. */
@@ -93,6 +126,10 @@ async function check() {
   const res = await fetch(url, { method: 'HEAD' })
   if (!res.ok) throw new Error(`storage file is not public (${res.status}): is the "social" bucket public?`)
   console.log(`Supabase OK: ${url}`)
+  if (FB_PAGE_ID) {
+    const { name } = await call(`/${FB_PAGE_ID}`, { fields: 'name,access_token' }, 'GET', FB, FB_TOKEN)
+    console.log(`Facebook Page OK: ${name}`)
+  }
 }
 
 async function main() {
@@ -103,11 +140,18 @@ async function main() {
     for (const item of queue.filter((i) => isDue(i))) {
       console.log(`${DRY_RUN ? '[dry run] ' : ''}posting ${item.date} ${item.time_ist} ${item.type}: ${item.files.join(', ')}`)
       if (DRY_RUN) continue
-      item.mediaId = await publish(item) // a failure throws: the run fails, GitHub emails you, nothing is marked posted
+      const { id, urls } = await publish(item) // a failure throws: the run fails, GitHub emails you, nothing is marked posted
+      item.mediaId = id
       item.status = 'posted'
       item.postedAt = new Date().toISOString()
-      writeFileSync(`queue/${f}`, JSON.stringify(queue, null, 1) + '\n') // save after each post so a later failure never re-posts it
+      const save = () => writeFileSync(`queue/${f}`, JSON.stringify(queue, null, 1) + '\n') // save after each post so a later failure never re-posts it
+      save()
       posted++
+      // Facebook is a bonus: a failure is logged and saved on the item, but never stops Instagram posting.
+      if (FB_PAGE_ID && FB_TOKEN) {
+        try { item.fbId = await publishFacebook(item, urls); console.log(`  facebook: ${item.fbId}`) } catch (e) { item.fbError = e.message; console.error(`  facebook failed: ${e.message}`) }
+        save()
+      }
     }
   }
   console.log(`${posted} posted`)

@@ -1,6 +1,6 @@
 # padharoji-social
 
-Posts Padharoji's Instagram (@padharoji.co.in) automatically. The schedule is planned week by week. Posts on hold have status `preview`.
+Posts Padharoji's Instagram (@padharoji.co.in) automatically, and the same posts to the Facebook Page "Padharoji" (part H). The schedule is planned week by week. Posts on hold have status `preview`.
 
 - `queue/*.json`: one file per week. Each post has a date, a time (IST), a type (`image`, `carousel`, `reel`), its files in `media/`, a caption and a status.
 - Status: `preview` (waiting for Harsh's OK) → `approved` (will post at its time) → `posted` (set by the job).
@@ -186,6 +186,25 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 
 ---
 
+## H. Also post to the Facebook Page
+
+> **Why:** many parents and relatives who plan Indian weddings use Facebook more than Instagram. Every post goes to the Page too: same photos, Reels and captions, right after Instagram. A Facebook failure is logged on the post (`fbError` in the queue) and never stops Instagram posting.
+
+*Where: Meta Business Settings, https://business.facebook.com/latest/settings/pages/?business_id=1157677683305888*
+
+1. **Accounts → Pages:** the Page **Padharoji** (ID `1490798000785134`) is listed. If not, **Add → Create a new Facebook Page**.
+2. **Accounts → Instagram accounts → padharoji.co.in → Connected assets:** connect the Padharoji Page.
+3. **Users → System users →** our posting user **→ Assign assets → Pages → Padharoji →** turn on **Content** (or Full control) **→ Save**.
+4. Same screen: **Generate token →** app **Padharoji Social**, expiry **Never**, tick `pages_show_list`, `pages_manage_posts`, `pages_read_engagement` → **Generate**. Copy it. Don't paste it in chat.
+5. GitHub secrets (same page as part G): **New repository secret** `FB_TOKEN` = that token. **New repository secret** `FB_PAGE_ID` = `1490798000785134`.
+6. Run the workflow with **Only check the setup** ticked. The log should now also show `Facebook Page OK: Padharoji`.
+
+✅ *Done when:* the check run shows `Facebook Page OK`. Without these two secrets the job simply skips Facebook.
+
+How each type goes to Facebook: an image is a photo post, a carousel is one multi-photo post, a Reel is a Facebook Reel. Facebook's ID is saved on the post as `fbId`.
+
+---
+
 # Instagram profile
 
 Fill these in on your phone: profile → **Edit profile**. Switch to a Business account first (part A).
@@ -261,6 +280,7 @@ GitHub emails you. Open the failed run in **Actions** and read the last red line
 | `OAuthException` or `access token` | The token is wrong or was revoked. Make a new one (see "The token"). |
 | `upload ... 4xx` | Check `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (must be the legacy service_role key, `eyJ…`), and that the `social` bucket is public. |
 | `ffmpeg` | A music file is broken. Replace it, or set `"music": "none"` on that Reel. |
+| `facebook failed` | Instagram still posted. Check `FB_TOKEN` (step H4) and that the system user has the Page (H3). That post won't be re-sent to Facebook; share it by hand from the Instagram app if you want it there. |
 | `failed to process` | Instagram rejected the video. Check it's an H.264 MP4 in 9:16, at least 3 seconds long. |
 
 After fixing it, click **Re-run jobs**. Posts already published stay `posted` and won't be posted again.

@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { istTime, isDue, storageAuth, pickTrack } from './post.mjs'
+import { istTime, isDue, storageAuth, pickTrack, fbSteps } from './post.mjs'
 
 test('IST time is 5:30 ahead of UTC', () => {
   assert.equal(istTime('2026-12-01', '12:30').toISOString(), '2026-12-01T07:00:00.000Z')
@@ -27,4 +27,15 @@ test('reels get a track: named, none, or rotated by date', () => {
   assert.equal(pickTrack({ type: 'image', date: '2026-12-01' }, list), null)
   assert.equal(pickTrack(reel, []), null)
   assert.notEqual(pickTrack(reel, list), pickTrack({ ...reel, date: '2026-12-02' }, list))
+})
+
+test('Facebook gets the same media and caption', () => {
+  const urls = ['u1', 'u2']
+  assert.deepEqual(fbSteps({ type: 'image', caption: 'hi' }, urls, 'P'), [['/P/photos', { url: 'u1', caption: 'hi' }]])
+  const c = fbSteps({ type: 'carousel', caption: 'hi' }, urls, 'P')
+  assert.deepEqual(c.map(([p]) => p), ['/P/photos', '/P/photos', '/P/feed'])
+  assert.equal(c[0][1].published, 'false')
+  assert.equal(c.at(-1)[1].message, 'hi')
+  assert.deepEqual(fbSteps({ type: 'reel' }, urls, 'P'), [['/P/video_reels', { upload_phase: 'start' }]])
+  assert.throws(() => fbSteps({ type: 'story' }, urls, 'P'))
 })
