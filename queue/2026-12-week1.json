@@ -32,9 +32,11 @@
    "voiceover/speed-up-voiceover.mp4"
   ],
   "caption": "How we made Padharoji 6× faster in one day ⚡\n\nThe database answered in 2 ms, but every API call took 0.78 s. Why? The API ran in the US and the database is in Mumbai, so every query crossed the ocean 🌊\n\nThe fix: move the API to a Mumbai server, next to the database.\nAPI call from India: 0.78 s → 0.125 s\n\nThen the phone side, on slow 4G:\n• Home page: 3.5 s → 2.5 s\n• JavaScript: 244 KB → 137 KB\n• Elements on the page: 8,614 → 1,235\n• Blank screens on tap: 53 → 0\n\nNow Grafana watches every endpoint live (p95 ≈ 22 ms).\n\nFull story on our blog: padharoji.co.in/blog (link in bio)\n\n#Padharoji #BuildInPublic #WebPerformance #IndianStartup #AWS #Mumbai #Developer #WeddingTech",
-  "status": "approved",
+  "status": "posted",
   "music": "none",
-  "note": "Tech update: speed work, Harsh's voiceover"
+  "note": "Tech update: speed work, Harsh's voiceover",
+  "mediaId": "18143789134619908",
+  "postedAt": "2026-11-25T03:03:12.174Z"
  },
  {
   "date": "2026-11-25",
