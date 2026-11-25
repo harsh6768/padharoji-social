@@ -74,8 +74,8 @@ async function mediaUrls(item) {
     : Promise.all(item.files.map((f) => upload(f)))
 }
 
-/** Posts already on Instagram but not yet on Facebook: by fbOrder if set (Harsh's pick for the Page), then oldest first. */
-export const needsFacebook = (queue) => queue.filter((i) => i.status === 'posted' && !i.fbId)
+/** Posts for the Facebook catch-up: on Instagram already, or picked with fbOrder (Harsh's order for the Page); never "fb": false. */
+export const needsFacebook = (queue) => queue.filter((i) => (i.status === 'posted' || i.fbOrder) && !i.fbId && i.fb !== false)
   .sort((a, b) => (a.fbOrder ?? 1e9) - (b.fbOrder ?? 1e9) || istTime(a.date, a.time_ist) - istTime(b.date, b.time_ist))
 
 async function publish(item) {
@@ -173,7 +173,7 @@ async function main() {
       save()
       posted++
       // Facebook is a bonus: a failure is logged and saved on the item, but never stops Instagram posting.
-      if (FB_PAGE_ID && FB_TOKEN) {
+      if (FB_PAGE_ID && FB_TOKEN && !item.fbId && item.fb !== false) { // fbId: already on the Page from the catch-up
         try { item.fbId = await publishFacebook(item, urls); console.log(`  facebook: ${item.fbId}`) } catch (e) { item.fbError = e.message; console.error(`  facebook failed: ${e.message}`) }
         save()
       }
