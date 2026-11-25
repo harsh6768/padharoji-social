@@ -65,12 +65,20 @@ async function waitReady(id) {
   throw new Error(`media ${id} still processing after 10 minutes`)
 }
 
-async function publish(item) {
+/** Uploads the post's files (a Reel with its music mixed in) and returns their public URLs. */
+async function mediaUrls(item) {
   const track = pickTrack(item, tracks())
   if (track) console.log(`  music: ${track}`)
-  const urls = track
+  return track
     ? [await upload(item.files[0], withMusic(`media/${item.files[0]}`, `music/${track}`))]
-    : await Promise.all(item.files.map((f) => upload(f)))
+    : Promise.all(item.files.map((f) => upload(f)))
+}
+
+/** Posts already on Instagram but not yet on Facebook, oldest first. */
+export const needsFacebook = (queue) => queue.filter((i) => i.status === 'posted' && !i.fbId).sort((a, b) => istTime(a.date, a.time_ist) - istTime(b.date, b.time_ist))
+
+async function publish(item) {
+  const urls = await mediaUrls(item)
   const me = `/${IG_USER_ID}/media`
   let id
   if (item.type === 'image') id = (await call(me, { image_url: urls[0], caption: item.caption })).id
@@ -132,8 +140,24 @@ async function check() {
   }
 }
 
+/** One-time catch-up: copies posts already on Instagram to the Facebook Page. Safe to run again: it skips posts that have an fbId. */
+async function backfill() {
+  if (!FB_PAGE_ID || !FB_TOKEN) throw new Error('add the FB_PAGE_ID and FB_TOKEN secrets first (README part H)')
+  for (const f of readdirSync('queue').filter((f) => f.endsWith('.json')).sort()) {
+    const queue = JSON.parse(readFileSync(`queue/${f}`, 'utf8'))
+    for (const item of needsFacebook(queue)) {
+      console.log(`${DRY_RUN ? '[dry run] ' : ''}to facebook: ${item.date} ${item.time_ist} ${item.type}: ${item.files.join(', ')}`)
+      if (DRY_RUN) continue
+      item.fbId = await publishFacebook(item, await mediaUrls(item)) // here a failure stops the run, so nothing is skipped silently
+      delete item.fbError
+      writeFileSync(`queue/${f}`, JSON.stringify(queue, null, 1) + '\n')
+    }
+  }
+}
+
 async function main() {
   if (process.env.CHECK === 'true') return check()
+  if (process.env.BACKFILL === 'true') return backfill()
   let posted = 0
   for (const f of readdirSync('queue').filter((f) => f.endsWith('.json')).sort()) {
     const queue = JSON.parse(readFileSync(`queue/${f}`, 'utf8'))

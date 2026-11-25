@@ -8,6 +8,10 @@ on:
         description: 'Only check the setup (posts nothing)'
         type: boolean
         default: false
+      backfill:
+        description: 'Copy posts already on Instagram to the Facebook Page (once)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: post
@@ -31,6 +35,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_TOKEN: ${{ secrets.FB_TOKEN }}
           CHECK: ${{ inputs.check }}
+          BACKFILL: ${{ inputs.backfill }}
       - name: Save what was posted
         if: always()
         run: |

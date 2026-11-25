@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { istTime, isDue, storageAuth, pickTrack, fbSteps } from './post.mjs'
+import { istTime, isDue, storageAuth, pickTrack, fbSteps, needsFacebook } from './post.mjs'
 
 test('IST time is 5:30 ahead of UTC', () => {
   assert.equal(istTime('2026-12-01', '12:30').toISOString(), '2026-12-01T07:00:00.000Z')
@@ -38,4 +38,14 @@ test('Facebook gets the same media and caption', () => {
   assert.equal(c.at(-1)[1].message, 'hi')
   assert.deepEqual(fbSteps({ type: 'reel' }, urls, 'P'), [['/P/video_reels', { upload_phase: 'start' }]])
   assert.throws(() => fbSteps({ type: 'story' }, urls, 'P'))
+})
+
+test('catch-up copies only Instagram posts missing on Facebook, oldest first', () => {
+  const q = [
+    { date: '2026-11-25', time_ist: '08:00', status: 'posted' },
+    { date: '2026-11-23', time_ist: '02:20', status: 'posted' },
+    { date: '2026-11-24', time_ist: '20:50', status: 'posted', fbId: 'x' },
+    { date: '2026-11-22', time_ist: '10:00', status: 'approved' },
+  ]
+  assert.deepEqual(needsFacebook(q).map((i) => i.date), ['2026-11-23', '2026-11-25'])
 })

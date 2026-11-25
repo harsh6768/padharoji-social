@@ -199,6 +199,8 @@ The bucket holds only post images and videos. It doesn't touch the app's data.
 5. GitHub secrets (same page as part G): **New repository secret** `FB_TOKEN` = that token. **New repository secret** `FB_PAGE_ID` = `1490798000785134`.
 6. Run the workflow with **Only check the setup** ticked. The log should now also show `Facebook Page OK: Padharoji`.
 
+7. Once, to copy posts already on Instagram to the Page: **Run workflow** → tick **Copy posts already on Instagram to the Facebook Page (once)** → **Run workflow**. It posts them oldest first and saves each one's `fbId`, so running it again never posts twice. Posts made by hand in the Instagram app (not in `queue/`) are not copied; share those from the Instagram app instead.
+
 ✅ *Done when:* the check run shows `Facebook Page OK`. Without these two secrets the job simply skips Facebook.
 
 How each type goes to Facebook: an image is a photo post, a carousel is one multi-photo post, a Reel is a Facebook Reel. Facebook's ID is saved on the post as `fbId`.
