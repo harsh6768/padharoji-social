@@ -25,7 +25,8 @@
   "status": "posted",
   "music": "none",
   "note": "Harsh's launch video, posted by hand on Instagram; here only so it also goes to Facebook",
-  "fbOrder": 2
+  "fbOrder": 2,
+  "fbId": "1475651740565894"
  },
  {
   "date": "2026-11-24",
@@ -38,7 +39,8 @@
   "status": "posted",
   "mediaId": "18002298438013803",
   "postedAt": "2026-11-24T15:24:52.355Z",
-  "fbOrder": 4
+  "fbOrder": 4,
+  "fbId": "1490798000785134_122102573367559727"
  },
  {
   "date": "2026-11-25",
@@ -53,7 +55,8 @@
   "note": "Tech update: speed work, Harsh's voiceover",
   "mediaId": "18143789134619908",
   "postedAt": "2026-11-25T03:03:12.174Z",
-  "fbOrder": 5
+  "fbOrder": 5,
+  "fbId": "4870589646509498"
  },
  {
   "date": "2026-11-25",
@@ -68,7 +71,8 @@
   "note": "Harsh's own voiceover version of the app tour",
   "fbOrder": 3,
   "mediaId": "18157876489490248",
-  "postedAt": "2026-11-25T14:03:18.478Z"
+  "postedAt": "2026-11-25T14:03:18.478Z",
+  "fbId": "2187002608843341"
  },
  {
   "date": "2026-11-25",
