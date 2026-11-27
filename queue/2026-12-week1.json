@@ -25,8 +25,8 @@
   "status": "posted",
   "music": "none",
   "note": "Harsh's launch video, posted by hand on Instagram; here only so it also goes to Facebook",
-  "fbOrder": 2,
-  "fbId": "1475651740565894"
+  "fbOrder": 1,
+  "fbDeleted": "1475651740565894"
  },
  {
   "date": "2026-11-24",
@@ -39,8 +39,8 @@
   "status": "posted",
   "mediaId": "18002298438013803",
   "postedAt": "2026-11-24T15:24:52.355Z",
-  "fbOrder": 4,
-  "fbId": "1490798000785134_122102573367559727"
+  "fbOrder": 2,
+  "fbDeleted": "1490798000785134_122102573367559727"
  },
  {
   "date": "2026-11-25",
@@ -55,8 +55,8 @@
   "note": "Tech update: speed work, Harsh's voiceover",
   "mediaId": "18143789134619908",
   "postedAt": "2026-11-25T03:03:12.174Z",
-  "fbOrder": 5,
-  "fbId": "4870589646509498"
+  "fbOrder": 3,
+  "fbDeleted": "4870589646509498"
  },
  {
   "date": "2026-11-25",
@@ -69,10 +69,10 @@
   "status": "posted",
   "music": "none",
   "note": "Harsh's own voiceover version of the app tour",
-  "fbOrder": 3,
+  "fbOrder": 4,
   "mediaId": "18157876489490248",
   "postedAt": "2026-11-25T14:03:18.478Z",
-  "fbId": "2187002608843341"
+  "fbDeleted": "2187002608843341"
  },
  {
   "date": "2026-11-25",
@@ -112,7 +112,8 @@
   "note": "Budget & vendors, Harsh's voiceover, posted now at his ask",
   "mediaId": "18376525192214233",
   "postedAt": "2026-11-26T16:03:05.886Z",
-  "fbId": "1670200918165708"
+  "fbDeleted": "1670200918165708",
+  "fbOrder": 5
  },
  {
   "date": "2026-11-27",
@@ -268,6 +269,7 @@
   "note": "Tip carousel: rooms for both families (Harsh adds music in the app)",
   "mediaId": "18353252125285869",
   "postedAt": "2026-11-27T04:49:09.703Z",
-  "fbId": "1490798000785134_122102563005559727"
+  "fbDeleted": "1490798000785134_122102563005559727",
+  "fbOrder": 6
  }
 ]
