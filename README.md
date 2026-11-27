@@ -8,6 +8,21 @@ Posts Padharoji's Instagram (@padharoji.co.in) automatically, and the same posts
 - If something fails, the run stops and GitHub emails you. A post is marked `posted` only after Instagram confirms it, so nothing is ever posted twice.
 - Tests: `node --test`
 
+## Post themes (locked by Harsh, 27 Nov 2026)
+
+Each kind of post has its own colour, so the grid stays easy to read. Cover and closing slides use the theme. Middle slides stay ivory.
+
+| Kind of post | Theme | Background | Text | Highlight |
+| --- | --- | --- | --- | --- |
+| Features and brand | Maroon (website colours) | `#801630` | cream `#fff7e8` | gold `#f6ac40` |
+| Funny wedding posts (Hinglish) | Mehndi green | `#25573f` → `#163a2a` | cream `#fff7e8` | gold `#f6ac40` |
+| Tips and recommendations | Lavender | `#ece4f7` → `#d6c8ef` | deep purple `#2e1a4f` | purple `#8a3fa0` |
+
+- Text colours follow a contrast check: dark backgrounds get light text, light backgrounds get dark text. Never black on blue, or white on yellow.
+- Spare themes (not in use): marigold (festivals), sky blue (travel and stay), rani pink.
+- Every post goes to both Instagram and the Facebook Page.
+- Source files for the slides: the project folder `brand/instagram/brand-posts/source/` (`themes.py` and `tips_themes.py` hold the colours).
+
 ---
 
 # Setup guide (one time, about 30 minutes)
