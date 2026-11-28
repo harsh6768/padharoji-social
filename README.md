@@ -389,3 +389,36 @@ After fixing it, click **Re-run jobs**. Posts already published stay `posted` an
 - Instagram allows up to 100 API posts per 24 hours. We use 2.
 - The API can't add Instagram library music, collabs or product tags. Do those by hand in the app.
 - Scheduled GitHub runs can start late. On 23 Nov the 8:30 PM run started at 12:24 AM, so the job now checks every 30 minutes. A post can still go out a little after its time.
+
+## I. Outside timer (cron-job.org), so posts go out on time
+
+> **Why:** GitHub's own timer (`schedule:` in post.yml) often starts runs hours late or skips them. On 28 Nov it skipped every run from 7:34 AM to 3 PM, so the 10 AM post went out 5 hours late. cron-job.org (free) starts the job every 30 minutes instead. GitHub's timer stays on as a spare. Two runs never post the same item: `concurrency: post` makes them wait in line, and each run reads the queue after the previous one saved it.
+
+### I1. Make a GitHub token that can only start this workflow
+
+*Where: https://github.com/settings/personal-access-tokens/new*
+
+1. **Token name:** `cron-job padharoji-social`
+2. **Expiration:** Custom → one year from today. Put a reminder in your calendar to renew it.
+3. **Resource owner:** harsh6768
+4. **Repository access:** Only select repositories → **padharoji-social**
+5. **Permissions → Repository permissions → Actions:** Read and write. Leave everything else as it is.
+6. **Generate token** and copy it (starts with `github_pat_`). Never paste it in a chat.
+
+### I2. Create the timer on cron-job.org
+
+*Where: https://console.cron-job.org/signup (free account), then **Create cronjob***
+
+1. **Title:** Padharoji posting
+2. **URL:** `https://api.github.com/repos/harsh6768/padharoji-social/actions/workflows/post.yml/dispatches`
+3. **Execution schedule:** Custom → Minutes: `1,31` (every hour, every day). Time zone: **Asia/Kolkata**.
+4. **Advanced** tab:
+   - **Request method:** POST
+   - **Headers** (add 3):
+     - `Accept` = `application/vnd.github+json`
+     - `Authorization` = `Bearer ` + your token (with a space after Bearer)
+     - `X-GitHub-Api-Version` = `2022-11-28`
+   - **Request body:** `{"ref":"main"}`
+5. **Save**, then **Test run**.
+
+✅ *Done when:* the test shows **204 No Content**, and GitHub → padharoji-social → Actions shows a new **Post to Instagram** run (event: workflow_dispatch).
