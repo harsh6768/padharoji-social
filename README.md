@@ -17,9 +17,11 @@ Each kind of post has its own colour, so the grid stays easy to read. Cover and 
 | Features and brand | Maroon (website colours) | `#801630` | cream `#fff7e8` | gold `#f6ac40` |
 | Funny wedding posts (Hinglish) | Mehndi green | `#25573f` → `#163a2a` | cream `#fff7e8` | gold `#f6ac40` |
 | Tips and recommendations | Lavender | `#ece4f7` → `#d6c8ef` | deep purple `#2e1a4f` | purple `#8a3fa0` |
+| Traditions ("Shaadi across India") | Kesar cream | `#fff1dc` → `#fbd9b0` | dark brown `#4a1d12` | burnt orange `#b4461b` |
 
 - Text colours follow a contrast check: dark backgrounds get light text, light backgrounds get dark text. Never black on blue, or white on yellow.
-- Spare themes (not in use): marigold (festivals), sky blue (travel and stay), rani pink.
+- Spare themes (not in use): sky blue (travel and stay), rani pink (special days), peacock blue. Marigold was tried and dropped.
+- Ritual posts use our own illustrations (`source/illus.py`), never emoji.
 - Every post goes to both Instagram and the Facebook Page.
 - Source files for the slides: the project folder `brand/instagram/brand-posts/source/` (`themes.py` and `tips_themes.py` hold the colours).
 
