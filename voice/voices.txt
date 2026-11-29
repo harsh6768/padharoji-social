@@ -1,0 +1,75 @@
+# Your voices
+CwhRBWXzGAHq8TQ4Fs17	Roger - Laid-Back, Casual, Resonant	premade
+EXAVITQu4vr4xnSDxMaL	Sarah - Mature, Reassuring, Confident	premade
+FGY2WhTYpPnrIDTdsKH5	Laura - Enthusiast, Quirky Attitude	premade
+IKne3meq5aSn9XLyUdCD	Charlie - Deep, Confident, Energetic	premade
+JBFqnCBsd6RMkjVDRZzb	George - Warm, Captivating Storyteller	premade
+N2lVS1w4EtoT3dr4eOWO	Callum - Husky Trickster	premade
+SAz9YHcvj6GT2YYXdXww	River - Relaxed, Neutral, Informative	premade
+SOYHLrjzK2X1ezoPC6cr	Harry - Fierce Warrior	premade
+TX3LPaxmHKxFdv7VOQHJ	Liam - Energetic, Social Media Creator	premade
+Xb7hH8MSUJpSbSDYk0k2	Alice - Clear, Engaging Educator	premade
+XrExE9yKIg1WjnnlVkGX	Matilda - Knowledgable, Professional	premade
+bIHbv24MWmeRgasZH58o	Will - Relaxed Optimist	premade
+cgSgspJ2msm6clMCkdW9	Jessica - Playful, Bright, Warm	premade
+cjVigY5qzO86Huf0OWal	Eric - Smooth, Trustworthy	premade
+hpp4J3VqNfWAUOO0d1Us	Bella - Professional, Bright, Warm	premade
+iP95p4xoKVk53GoZ742B	Chris - Charming, Down-to-Earth	premade
+nPczCjzI2devNBz1zQrb	Brian - Deep, Resonant and Comforting	premade
+onwK4e9ZLuTAKqWW03F9	Daniel - Steady Broadcaster	premade
+pFZP5JQG7iQjIQuC4Bku	Lily - Velvety Actress	premade
+pNInz6obpgDQGcFmaJgB	Adam - Dominant, Firm	premade
+pqHfZKP75CvOlQylNhV4	Bill - Wise, Mature, Balanced	premade
+RZrUDRPEZz3qhqFYVYC9	Kathy - Calm, Soft-spoken American Woman	professional
+iCrDUkL56s3C8sCRl7wb	Hope - soothing narrator	professional
+DvUYlvbPHpMRX22a8i8c	Hrushi - Calm	professional
+PStJ2DzQnh8zxG5PDf1s	Lyan - Female Genuine Casual Ads	professional
+Be3X8pg7kLN4vyyMC3QN	Tara - Calm & Cinematic Ad	professional
+fA4eSDsx5xNZ1RV7zEu5	Tara - Chill Girlfriend	professional
+AeRdCCKzvd23BpJoofzx	Nathaniel - Engaging, British and Calm	professional
+FwuKjlVpi0N3exead7ji	Raj – Indian English Ads & Social	professional
+tA6LGZpsqStKtSaGiXND	Tara – Hindi Reels Explainer Style	professional
+zMndFmtlJvAIQjxXWZTU	Shanaya - Respectful Hindi Survey Caller	professional
+UH2Uz5xXGm6QUNMd75r4	Sneha L - Hindi	professional
+
+# Hindi voices in the library
+1Bb2eR8H6Jao7nDcKFPc	Ravnoor - Deep, Calm & Engaging	male	standard	Warm, clear Indian voice for educational narration, with natural Hindi-English m
+O3CZpR3Wz0cXCOocO5Yc	Guddu - Smart & Friendly Assistant	male	standard	Natural, helpful and conversational — Guddu sounds like a person who already kno
+aVsH2QiTeYCLxmNw8Mpz	Anu - Warm & Natural Hindi	female	standard	A warm, natural Hindi voice with clear pronunciation and a friendly, steady deli
+qebJRAmIF2b0afOqnqep	Amit - Calm & Reflective	male	standard	A calm, unhurried male voice with a clear Indian English accent. Warm and conver
+tvOQjMjWulaQT4UMmYGO	R Narvaria - Male, solid base	male	standard	Friendly, conversational, and smooth young aged Indian Hindi voice. Ideal for co
+XDfwp1RFKCYf23DTwJtV	Srijan - Narrration	male	standard	Storytelling, Talks and Reels.
+42s6AdfcJRtU6Eb86nEC	Pratik - The Indian Storyteller	male	marathi	A natural, expressive Indian male voice with a clear, warm and confident tone. S
+39m7C2CL9vJqXNRnEBUD	Mayank - Energetic Hinglish Explainer	male	standard	Young Indian male with an energetic, friendly, and conversational Hinglish deliv
+CwC6av1rPz6HaAYIqx5i	Adarsh - Hinglish 	male	standard	A versatile Indian male speaking style with fluent Hindi, English, and Hinglish 
+e5mBv27JVqEiMdnH1Nwk	Vivaan - Romantic & Flirty Hindi	male	standard	A youthful, romantic Hindi male voice with a naturally sensual, charming and pla
+EepygQ226FRlWBO9b5wa	Kanika - Desi Marwadi Narrator	female	marwadi	Expressive, engaging and dramatic — Kanika tells a story the way a grandmother d
+2RdKCZERvGDXJxxfTJ8B	Zara - Fast Paced Customer Care Agent	female	standard	Clear, professional and Quick, Zara is one of the most-used voices on ElevenLabs
+Gg8w3V4M72LMPIuZF5p6	Tushaar Shetty - Mature, Deep	male	standard	Deep, mature male voice with a rich, resonant tone and natural Indian Hindi acce
+lPvHHxMBfS048MyOWMC4	Madhus - Natural	male	rajasthani	A natural human voice.
+V87Uzjfbj9bEXWLbZoo6	Armaan - Scared & Anxious Actor	male	standard	Fearful, Nervous, Tense — Armaan carries panic in Hindi the way it really sounds
+FK0rLKn1gdFjYpbmOFYc	Kanika - Friendly Marwadi Girl	female	marwadi	Natural, warm and relatable — Kanika talks the way a neighbour does over the gat
+qTfOSzFD6Gj0Lqj24KTF	Heena M - Engaging Cinematic Narrator	female	standard	Warm, Captivating, Immersive — Heena M tells Hindi stories like a film rolling i
+M3WCUXTJRAS6EDSrpH2f	Guddu - Funny, Happy & Comedic	male	standard	Friendly, relatable and expressive — Guddu lands a joke with a grin you can hear
+bNHScow25Z1lukXGFneu	Anshu - Northern Hindi	male	standard	A natural Hindi-speaking style with an authentic North Indian accent.
+o8KMCBWQmfMM7WkvqWJp	Yogendra - Storyteller	male	standard	Storytelling Voice.
+y2KaCMG1NHndTm54Pr8q	Armaan - Grumpy, Annoyed Character	male	standard	Angry, Frustrated, Fierce — Armaan plays the man whose patience runs out by the 
+UxrUubhKgQEtbj9QxDAD	Devrath - Bright, Happy Character	male	standard	Joyful, Cheerful, Positive — Devrath lights up Hindi scenes with the laugh of a 
+3OoZto9Iqtw3UoTbyuY0	Neerja M - Expressive Chatty Gossip Girl	female	standard	Dramatic, Conversational, Expressive — Neerja M spills the tea in everyday Hindi
+bZUM1MOlBqnJAQ6YUKWn	Bismil - Marwadi Desi Friend	male	marwadi	Conversational, Relatable, Regional — Bismil speaks Hindi with a warm Marwadi li
+3aVSYngN97kYGwRG442x	Shubham - Warm	male	khariboli	Natural, friendly Hindi voice with a warm, relaxed conversational tone.
+YmDGfwLkzr5QFqCIYYxU	Gautam - Crisp Hindi Narrator	male	standard	Crisp, natural Hindi with a steady pace and a conversational feel. A good fit fo
+Dg5c7ZrZk0lBCqvxgWeI	Raunak M - Expressive Ad Commercial	male	standard	Emotional, Bold, Desi — Raunak M sells in Hindi with a storyteller's heart and a
+MaJjkQJkKTqVB1XVQopL	Devika - Warm Hindi Narrator	female	standard	Warm, mature Indian female voice for Hindi Narration. Clear diction, an unhurrie
+GBvFxuGF7PvGzs7tI9fJ	Vedish - Podcast & Interview Host	male	standard	Conversational, Thoughtful, Natural & Human-like — Vedish talks in polished ever
+QCoV0Kn148gUghevEKxC	Raqib - Angry, Irritated & Loud Guy	male	standard	Annoyed, Fierce, Frustrated — Raqib shouts in sharp, crisp Hindi the way a man f
+KAi8eBiVAHtjPKGBZw3H	Sahil - Versatile	male	standard	A natural, versatile Indian male voice combining conversational warmth with enga
+sMfpGFsaOYAHWEiUj9cx	SimranAg - Sweet, Energetic & Versatile	female	standard	A sweet, expressive and versatile Indian female voice with a blend of funny, rom
+5WzSEX8Olqoxyg983ObF	Amit - Warm, Smooth & Engaging	male	standard	A warm, calm, clear, expressive Indian Hindi male voice with natural pronunciati
+9hBJwOZCqm57OjK8sIu9	Tarini - Quick Action Call Agent	female	standard	Quick, responsive and energetic — Tarini has a frozen UPI handle unblocked, the 
+6plqqDieJcev2aPKbxX2	Natraj - Typical Hindi Cricket Commentry	male	standard	Energetic, Thrilling, Loud — Natraj calls cricket, kabaddi and football in high-
+VXrVA5ICBdxC3ymFJeUr	Swastik M - Raw & Real Stories for Kids	male	standard	Authentic, Warm, Desi — Swastik M tells Hindi bedtime tales the way a chacha doe
+L2gEBJ34igCY3FC8K9MQ	Tulsi M - Polite, Conversational Agent	female	standard	Respectful, Interactive, Professional — Tulsi M handles Hindi support calls with
+0GX60Gc0c2xLTa6QCDkV	Dev Shah - Expressive & Real Friend	male	standard	Relatable, Conversational, Honest — Dev Shah talks in everyday Hindi like the gu
+PxwkR1hvdP8F80sNTjMh	Palak M - Natural Human-like Companion	female	standard	Expressive, Warm, Romantic — Palak M talks in soft everyday Hindi as if she has 
+ZiegkVXH2N0njgjfvwwq	Agastya - Passionate Love Artist	male	standard	Romantic, Immersive, Tender — Agastya carries Hindi romance like someone still h
