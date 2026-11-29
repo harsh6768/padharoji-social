@@ -425,3 +425,20 @@ After fixing it, click **Re-run jobs**. Posts already published stay `posted` an
 5. **Save**, then **Test run**.
 
 ✅ *Done when:* the test shows **204 No Content**, and GitHub → padharoji-social → Actions shows a new **Post to Instagram** run (event: workflow_dispatch).
+
+## J. Voiceovers with ElevenLabs
+
+Reel voiceovers are made by the **Voiceover** workflow (`.github/workflows/voiceover.yml`, code in `voice/tts.mjs`). It sends each line of a script to ElevenLabs and saves the MP3s in `voice/out/<script name>/`. Claude then puts them under the video.
+
+One-time setup:
+
+1. In ElevenLabs (website, not the phone app), open https://elevenlabs.io/app/settings/api-keys and click **Create API key**. Name it "Padharoji Reels" and allow only **Text to Speech** and **Voices (read)**.
+2. In GitHub, open https://github.com/harsh6768/padharoji-social/settings/secrets/actions, click **New repository secret**, set the name to `ELEVENLABS_API_KEY`, paste the key and save. Never paste the key in chat.
+
+Using it:
+
+- Run the workflow with `script` = `voices` to list your voices and Hindi voices in `voice/voices.txt`.
+- Run it with `script` = `voice/tagline.json` (or `voice/product.json`) and a `voice` id to make the MP3s.
+- Scripts are JSON: `{ "voice": "<id>", "lines": [{ "id": "1", "text": "..." }] }`. Write Hindi in Devanagari for the most natural voice. Model: Eleven Multilingual v2.
+
+Done when: `voice/out/tagline/1.mp3` and the others appear in the repo after a run.

@@ -1,0 +1,35 @@
+name: Voiceover
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: 'voices, or a script file such as voice/tagline.json'
+        required: true
+        default: voices
+      voice:
+        description: 'ElevenLabs voice id (optional, overrides the script)'
+        required: false
+permissions:
+  contents: write
+concurrency: voiceover
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node voice/tts.mjs "$SCRIPT" "$VOICE"
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          SCRIPT: ${{ inputs.script }}
+          VOICE: ${{ inputs.voice }}
+      - name: Save files
+        env:
+          SCRIPT: ${{ inputs.script }}
+        run: |
+          git config user.name harsh6768
+          git config user.email 25931598+harsh6768@users.noreply.github.com
+          git add voice
+          git diff --cached --quiet || (git commit -m "Voiceover: $SCRIPT" && git push)
