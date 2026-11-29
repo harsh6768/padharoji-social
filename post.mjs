@@ -78,13 +78,21 @@ async function mediaUrls(item) {
 export const needsFacebook = (queue) => queue.filter((i) => (i.status === 'posted' || i.fbOrder) && !i.fbId && i.fb !== false)
   .sort((a, b) => (a.fbOrder ?? 1e9) - (b.fbOrder ?? 1e9) || istTime(a.date, a.time_ist) - istTime(b.date, b.time_ist))
 
+/** Instagram container params for a Reel. trial: true = Trial Reel (shown to non-followers first; Instagram moves it to followers if it does well). */
+export function reelParams(item, url) {
+  const p = { media_type: 'REELS', video_url: url, caption: item.caption }
+  if (item.trial) p.trial_params = JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' })
+  else p.share_to_feed = 'true'
+  return p
+}
+
 async function publish(item) {
   const urls = await mediaUrls(item)
   const me = `/${IG_USER_ID}/media`
   let id
   if (item.type === 'image') id = (await call(me, { image_url: urls[0], caption: item.caption })).id
   else if (item.type === 'reel') {
-    id = (await call(me, { media_type: 'REELS', video_url: urls[0], caption: item.caption, share_to_feed: 'true' })).id
+    id = (await call(me, reelParams(item, urls[0]))).id
     await waitReady(id)
   } else if (item.type === 'carousel') {
     const children = []

@@ -442,3 +442,7 @@ Using it:
 - Scripts are JSON: `{ "voice": "<id>", "lines": [{ "id": "1", "text": "..." }] }`. Write Hindi in Devanagari for the most natural voice. Model: Eleven Multilingual v2.
 
 Done when: `voice/out/tagline/1.mp3` and the others appear in the repo after a run.
+
+### Trial Reels
+
+Add `"trial": true` to a Reel in the queue to post it as an Instagram **Trial Reel**: it is shown to non-followers first, and Instagram shares it with followers automatically if it does well (`graduation_strategy: SS_PERFORMANCE`). Reels with a voiceover also need `"music": "none"`, or the job replaces the voice with a music track. The Facebook copy is posted as a normal Reel.

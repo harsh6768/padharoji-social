@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { istTime, isDue, storageAuth, pickTrack, fbSteps, needsFacebook } from './post.mjs'
+import { istTime, isDue, storageAuth, pickTrack, fbSteps, needsFacebook, reelParams } from './post.mjs'
 
 test('IST time is 5:30 ahead of UTC', () => {
   assert.equal(istTime('2026-12-01', '12:30').toISOString(), '2026-12-01T07:00:00.000Z')
@@ -53,4 +53,11 @@ test('catch-up copies only Instagram posts missing on Facebook, oldest first', (
   q[3].fbOrder = 2 // not on Instagram yet, but picked for the Page
   q[1].fb = false
   assert.deepEqual(needsFacebook(q).map((i) => i.date), ['2026-11-25', '2026-11-22'])
+})
+
+test('trial Reels send trial_params and skip share_to_feed', () => {
+  const trial = reelParams({ caption: 'c', trial: true }, 'u')
+  assert.deepEqual(JSON.parse(trial.trial_params), { graduation_strategy: 'SS_PERFORMANCE' })
+  assert.equal(trial.share_to_feed, undefined)
+  assert.equal(reelParams({ caption: 'c' }, 'u').share_to_feed, 'true')
 })
