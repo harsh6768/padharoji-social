@@ -45,7 +45,7 @@ if (cmd === 'voices') {
     const r = await fetch(`${API}/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
       method: 'POST', headers: { ...h, 'content-type': 'application/json' },
       body: JSON.stringify({ text: line.text, model_id: script.model || 'eleven_multilingual_v2',
-        voice_settings: { stability: 0.45, similarity_boost: 0.8, style: 0.3, use_speaker_boost: true } }),
+        voice_settings: { stability: 0.45, similarity_boost: 0.8, style: 0.3, use_speaker_boost: true, ...(script.settings || {}) } }),
     });
     if (!r.ok) throw new Error(`${line.id} ${r.status} ${await r.text()}`);
     fs.writeFileSync(path.join(dir, line.id + '.mp3'), Buffer.from(await r.arrayBuffer()));
