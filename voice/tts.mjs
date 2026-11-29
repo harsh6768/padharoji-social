@@ -4,7 +4,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const KEY = process.env.ELEVENLABS_API_KEY;
+// The repo secret may be spelled a few ways (e.g. ELAVANLAB_API_KEY), so pick any secret named like "el...lab".
+function findKey() {
+  if (process.env.ELEVENLABS_API_KEY) return process.env.ELEVENLABS_API_KEY;
+  const all = JSON.parse(process.env.ALL_SECRETS || '{}');
+  const names = Object.keys(all);
+  console.log('Secrets this job can see:', names.join(', ') || '(none)');
+  const name = names.find(n => /^EL.*LAB/i.test(n));
+  if (name) console.log('Using secret', name);
+  return name ? all[name].trim() : '';
+}
+const KEY = findKey();
 const API = 'https://api.elevenlabs.io';
 if (!KEY) { console.error('ELEVENLABS_API_KEY is missing'); process.exit(1); }
 const h = { 'xi-api-key': KEY };

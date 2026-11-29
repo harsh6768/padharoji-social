@@ -22,7 +22,7 @@ jobs:
           node-version: 22
       - run: node voice/tts.mjs "$SCRIPT" "$VOICE"
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY || secrets.ELEVANLABS_API_KEY || secrets.ELAVANLAB_API_KEY }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
           SCRIPT: ${{ inputs.script }}
           VOICE: ${{ inputs.voice }}
       - name: Save files
