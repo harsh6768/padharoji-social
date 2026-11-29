@@ -446,3 +446,5 @@ Done when: `voice/out/tagline/1.mp3` and the others appear in the repo after a r
 ### Trial Reels
 
 Add `"trial": true` to a Reel in the queue to post it as an Instagram **Trial Reel**: it is shown to non-followers first, and Instagram shares it with followers automatically if it does well (`graduation_strategy: SS_PERFORMANCE`). Reels with a voiceover also need `"music": "none"`, or the job replaces the voice with a music track. The Facebook copy is posted as a normal Reel.
+
+Note (29 Nov 2026): Instagram refused our first trial Reel: "The Instagram account does not meet the trial reel follower requirement" (error subcode 2207081). Trial Reels through the API only work once the account has enough followers.
