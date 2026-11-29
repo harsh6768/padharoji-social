@@ -433,7 +433,7 @@ Reel voiceovers are made by the **Voiceover** workflow (`.github/workflows/voice
 One-time setup:
 
 1. In ElevenLabs (website, not the phone app), open https://elevenlabs.io/app/settings/api-keys and click **Create API key**. Name it "Padharoji Reels" and allow only **Text to Speech** and **Voices (read)**.
-2. In GitHub, open https://github.com/harsh6768/padharoji-social/settings/secrets/actions, click **New repository secret**, set the name to `ELEVENLABS_API_KEY`, paste the key and save. Never paste the key in chat.
+2. In GitHub, open https://github.com/harsh6768/padharoji-social/settings/secrets/actions, click **New repository secret**, set the name to `ELEVENLABS_API_KEY`, paste the key and save. Never paste the key in chat. (The secret was saved as `ELEVANLABS_API_KEY`; the workflow accepts either spelling.)
 
 Using it:
 
