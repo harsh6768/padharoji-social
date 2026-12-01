@@ -1,454 +1,487 @@
 [
- {
-  "date": "2026-11-23",
-  "time_ist": "02:20",
-  "type": "image",
-  "files": [
-   "day1/day1-logo-reveal.png"
-  ],
-  "caption": "Padharo sa 🙏\n\n\"Padharo\" is how Rajasthan welcomes a guest. Padharoji is how your wedding welcomes every family: who's coming, which room, who picks up whom, all in one calm place.\n\nOur mark is a paisley, the motif of mehendi and wedding silks, with a diya's glow inside 🪔\n\nNow live at padharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
-  "status": "posted",
-  "note": "Live test post at Harsh's ask (was 1 Dec 12:30)",
-  "mediaId": "18079362167727941",
-  "postedAt": "2026-11-22T20:55:15.285Z",
-  "fbOrder": 1,
-  "fbId": "1490798000785134_122101353255559727"
- },
- {
-  "date": "2026-11-23",
-  "time_ist": "14:30",
-  "type": "reel",
-  "files": [
-   "launch-video/padharoji-launch-final-v4.mp4"
-  ],
-  "caption": "Meet Padharoji 🙏\n\nI'm Harsh, and I built Padharoji for every family planning a big Indian wedding: guest lists, RSVPs, hotel rooms and pickups, all in one calm place. No more chasing relatives on WhatsApp.\n\nIt's free to use. Try it at padharoji.co.in\n\n#Padharoji #IndianWedding #WeddingPlanning #ShaadiSeason #BigFatIndianWedding #MadeInIndia",
-  "status": "posted",
-  "music": "none",
-  "note": "Harsh's launch video, posted by hand on Instagram; here only so it also goes to Facebook",
-  "fbOrder": 1,
-  "fbDeleted": "1475651740565894",
-  "fbId": "1471505511762475"
- },
- {
-  "date": "2026-11-24",
-  "time_ist": "20:50",
-  "type": "image",
-  "files": [
-   "week1/day3-founder-1.png"
-  ],
-  "caption": "Why Padharoji? 🙏\n\nEvery Indian wedding runs on love, and on a hundred phone calls. Who's coming, which room, which train, who goes to the station.\n\nI built Padharoji so families can spend those days together, not on the phone. One link per family, and every answer in one calm place.\n\nIf it helps your family's wedding, that's all I hoped for. Padharo sa 🪔\n\n– Harsh\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
-  "status": "posted",
-  "mediaId": "18002298438013803",
-  "postedAt": "2026-11-24T15:24:52.355Z",
-  "fbOrder": 2,
-  "fbDeleted": "1490798000785134_122102573367559727",
-  "fbId": "1490798000785134_122102654091559727"
- },
- {
-  "date": "2026-11-25",
-  "time_ist": "08:00",
-  "type": "reel",
-  "files": [
-   "voiceover/speed-up-voiceover.mp4"
-  ],
-  "caption": "How we made Padharoji 6× faster in one day ⚡\n\nThe database answered in 2 ms, but every API call took 0.78 s. Why? The API ran in the US and the database is in Mumbai, so every query crossed the ocean 🌊\n\nThe fix: move the API to a Mumbai server, next to the database.\nAPI call from India: 0.78 s → 0.125 s\n\nThen the phone side, on slow 4G:\n• Home page: 3.5 s → 2.5 s\n• JavaScript: 244 KB → 137 KB\n• Elements on the page: 8,614 → 1,235\n• Blank screens on tap: 53 → 0\n\nNow Grafana watches every endpoint live (p95 ≈ 22 ms).\n\nFull story on our blog: padharoji.co.in/blog (link in bio)\n\n#Padharoji #BuildInPublic #WebPerformance #IndianStartup #AWS #Mumbai #Developer #WeddingTech",
-  "status": "posted",
-  "music": "none",
-  "note": "Tech update: speed work, Harsh's voiceover",
-  "mediaId": "18143789134619908",
-  "postedAt": "2026-11-25T03:03:12.174Z",
-  "fbOrder": 3,
-  "fbDeleted": "4870589646509498",
-  "fbId": "29139754275645825"
- },
- {
-  "date": "2026-11-25",
-  "time_ist": "19:30",
-  "type": "reel",
-  "files": [
-   "voiceover/app-tour-reel-voiceover.mp4"
-  ],
-  "caption": "Your whole wedding. One app. 30 seconds ⏱️\n\nGuests ✅ Rooms ✅ Pickups ✅ Budget ✅ Invites ✅\n\nWhich part would help your family most? Tell me below 👇\n\nSend this to the person planning the next shaadi in your family 💌\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
-  "status": "posted",
-  "music": "none",
-  "note": "Harsh's own voiceover version of the app tour",
-  "fbOrder": 4,
-  "mediaId": "18157876489490248",
-  "postedAt": "2026-11-25T14:03:18.478Z",
-  "fbDeleted": "2187002608843341",
-  "fbId": "1422843726285844"
- },
- {
-  "date": "2026-11-25",
-  "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "day1/day1-reel-padharo-sa.mp4"
-  ],
-  "caption": "Who's coming? Which room? Who picks up whom? 🤯\n\nPadharo sa. Your wedding guests, in one calm place ✨\n\npadharoji.co.in\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
-  "status": "preview"
- },
- {
-  "date": "2026-11-26",
-  "time_ist": "20:30",
-  "type": "carousel",
-  "files": [
-   "launch-carousel/slide-1.png",
-   "launch-carousel/slide-2.png",
-   "launch-carousel/slide-3.png",
-   "launch-carousel/slide-4.png",
-   "launch-carousel/slide-5.png",
-   "launch-carousel/slide-6.png"
-  ],
-  "caption": "Who's coming? Which room? Who picks up Mausi ji from the station? 🙏\n\nEvery Indian wedding runs on a hundred phone calls. Padharoji puts it all in one calm place:\n\n💌 Send one invite link on WhatsApp. Every family replies for everyone in their home.\n🏨 Give each family a room. They see it on their own link.\n🚉 Station and airport pickups, grouped by time. Send the list to the driver in one tap.\n💰 Two families, two books. Shared costs split, with Settle up.\n\n34 invite designs, including Hindu, Muslim, Christian, Sikh, Parsi, Buddhist and mixed-faith weddings. Free, and works on any phone. Guests never need to log in.\n\nPadharo sa 🪔 padharoji.co.in (link in bio)\n\nSave this for your wedding, and send it to the family group.\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #WeddingGuests #ShaadiKiTaiyari #DestinationWedding #WeddingIndia #BrideToBe #GroomToBe #WeddingChecklist",
-  "status": "preview"
- },
- {
-  "date": "2026-11-26",
-  "time_ist": "21:00",
-  "type": "reel",
-  "files": [
-   "voiceover/budget-vendors-voiceover.mp4"
-  ],
-  "caption": "9 vendors. 2 families. 1 budget. 😵💸\n\nPadharoji keeps the shaadi's money in one calm place:\n✅ Paid, to pay and what's left, at a glance\n✅ Vendors to book: see what's booked and what's left to find\n✅ Still talking? Save the quote. It stays out of your totals\n✅ Cost by function: Mehendi, Sangeet, Wedding\n✅ Add a payment, call or WhatsApp any vendor, download the budget\n✅ Each family keeps its own books. Shared costs split, Settle up shows who owes whom\n\nSave this for your planning days 📌\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingBudget #IndianWedding #ShaadiSeason #WeddingPlanning #ShaadiKiTaiyari #WeddingVendors #DesiWedding",
-  "status": "posted",
-  "music": "none",
-  "note": "Budget & vendors, Harsh's voiceover, posted now at his ask",
-  "mediaId": "18376525192214233",
-  "postedAt": "2026-11-26T16:03:05.886Z",
-  "fbDeleted": "1670200918165708",
-  "fbOrder": 5,
-  "fbId": "2139511350011636"
- },
- {
-  "date": "2026-11-27",
-  "time_ist": "18:30",
-  "type": "reel",
-  "files": [
-   "voiceover/wedding-switcher-voiceover.mp4"
-  ],
-  "caption": "One login. Every wedding in the family 💍\n\nYour own wedding, your sister's, your best friend's. On Padharoji, tap ⇅ at the top (or your profile card on a laptop) and switch in one tap. Helping with one side? It shows that too.\n\nMy weddings keeps them sorted: active, completed, archived.\n\nTag the cousin who's in every wedding group 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #ShaadiKiTaiyari #DesiWedding #WeddingReels #WeddingSeason",
-  "status": "posted",
-  "music": "none",
-  "note": "Wedding switcher, voiceover version",
-  "mediaId": "18136899754862877",
-  "postedAt": "2026-11-27T13:04:56.051Z",
-  "fbId": "3422132527970195"
- },
- {
-  "date": "2026-11-27",
-  "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "week1/day2-reel-whatsapp-group.mp4"
-  ],
-  "caption": "Every shaadi WhatsApp group, ever 😅📱\n\nMausi ji wants her hotel. Chachu wants a pickup. Bua wants the Sangeet date.\n\nWith Padharoji, each family gets one link. They reply, you see every answer in one place.\n\nTag the cousin who runs your family group 👇\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
-  "status": "preview"
- },
- {
-  "date": "2026-11-28",
-  "time_ist": "20:30",
-  "type": "carousel",
-  "files": [
-   "week1/day4-invites-1.png",
-   "week1/day4-invites-2.png",
-   "week1/day4-invites-3.png",
-   "week1/day4-invites-4.png",
-   "week1/day4-invites-5.png"
-  ],
-  "caption": "Send one link on WhatsApp. Every family replies 💌\n\n1️⃣ They tap the link and see your invite, with their name on it\n2️⃣ One person answers for the whole family, function by function\n3️⃣ They get a thank you, and a page with their stay and pickup\n\nNo app to download. No login.\n\nSave this for when you send your invites 📌\n\n#Padharoji #WeddingInvite #WeddingInvitation #DigitalInvite #IndianWedding #ShaadiCard #EInvite #WeddingRSVP",
-  "status": "preview"
- },
- {
-  "date": "2026-11-29",
-  "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "week1/day3-reel-app-tour.mp4"
-  ],
-  "caption": "Your whole wedding, one app 📲\n\nHome ➜ what to do next\nGuests ➜ every family, every reply\nRooms ➜ who stays where\nPickups ➜ station and airport, sorted\nBudget ➜ two families, two books\nInvites ➜ 34 designs, every faith\n\nTry it at padharoji.co.in (link in bio)\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
-  "status": "preview"
- },
- {
-  "date": "2026-11-30",
-  "time_ist": "20:30",
-  "type": "carousel",
-  "files": [
-   "week1/day5-faith-1.png",
-   "week1/day5-faith-2.png",
-   "week1/day5-faith-3.png",
-   "week1/day5-faith-4.png",
-   "week1/day5-faith-5.png",
-   "week1/day5-faith-6.png"
-  ],
-  "caption": "Every wedding, in its own colours 🌙🪔⛪🪯\n\nPadharoji has invite designs for Hindu, Muslim, Christian, Sikh, Parsi, Buddhist and mixed-faith weddings, from Nikah Noor and Anand Karaj to Goan Chapel and Bodhi Leaf.\n\nTap your faith and see only the designs made for it.\n\nShare this with a friend who is getting married this season 💛\n\n#Padharoji #Nikah #AnandKaraj #ChristianWedding #ParsiWedding #BuddhistWedding #InterfaithWedding #IndianWedding #WeddingInvite",
-  "status": "preview"
- },
- {
-  "date": "2026-12-02",
-  "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "week1/day4-reel-designs.mp4"
-  ],
-  "caption": "34 invite designs. Which one is yours? 👀\n\nMarigold, Mehendi Hands, Royal Elephants, Diya Night, Kerala Backwaters and many more. Every family sees it with their own name.\n\nComment your favourite 👇\n\n#Padharoji #WeddingInvite #WeddingInvitation #DigitalInvite #IndianWedding #ShaadiCard #EInvite #WeddingRSVP",
-  "status": "preview"
- },
- {
-  "date": "2026-12-04",
-  "time_ist": "20:30",
-  "type": "carousel",
-  "files": [
-   "week1/day6-checklist-1.png",
-   "week1/day6-checklist-2.png",
-   "week1/day6-checklist-3.png"
-  ],
-  "caption": "8 things to ask every guest family 📝\n\n1. Who from the family is coming\n2. Which functions they'll attend\n3. Do they need a room\n4. When they arrive\n5. Train or flight number\n6. Do they need a pickup\n7. When they're leaving\n8. One WhatsApp number\n\nSave this, and send it to whoever is making the guest list 📌\n\n#Padharoji #WeddingChecklist #WeddingPlanning #IndianWedding #ShaadiKiTaiyari #DestinationWedding #BrideToBe #GroomToBe",
-  "status": "preview"
- },
- {
-  "date": "2026-12-06",
-  "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "week1/day6-reel-family-reply.mp4"
-  ],
-  "caption": "How a family replies on Padharoji ⏱️\n\nTap the link from WhatsApp, say who's coming, done. Then their room and pickup are on one page.\n\nNo app. No login. Just a link.\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
-  "status": "preview"
- },
- {
-  "date": "2026-12-08",
-  "time_ist": "20:30",
-  "type": "carousel",
-  "files": [
-   "week1/day7-rooms-1.png",
-   "week1/day7-rooms-2.png",
-   "week1/day7-rooms-3.png",
-   "week1/day7-rooms-4.png"
-  ],
-  "caption": "Every family knows where they're staying 🏨\n\nSee who still needs a room across all your hotels. Pick a room, tick who stays. They see the hotel, check-in time and room on their own link.\n\nNo more calls the night before 🙏\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
-  "status": "preview"
- },
- {
-  "date": "2026-12-10",
-  "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "week1/day5-reel-faith-filter.mp4"
-  ],
-  "caption": "Nikah, Anand Karaj, church, pheras, and more 💛\n\nFilter invite designs by faith on Padharoji. padharoji.co.in\n\n#Padharoji #Nikah #AnandKaraj #ChristianWedding #ParsiWedding #BuddhistWedding #InterfaithWedding #IndianWedding #WeddingInvite",
-  "status": "preview"
- },
- {
-  "date": "2026-12-12",
-  "time_ist": "20:30",
-  "type": "reel",
-  "files": [
-   "week1/day7-reel-give-room.mp4"
-  ],
-  "caption": "10 families still need a room? 😰\n\nTap \"Give a room\", pick a room, tick who stays. Done ✅\n\npadharoji.co.in\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
-  "status": "preview"
- },
- {
-  "date": "2026-11-28",
-  "time_ist": "18:30",
-  "type": "reel",
-  "files": [
-   "voiceover/invite-views-voiceover.mp4"
-  ],
-  "caption": "Your invite, on every screen 📱💻\n\nMost families open your invite on a phone. Some on a laptop. On Padharoji you can preview any design both ways before you send it. One tap to switch, no reload.\n\n34 designs. Pick yours, check both views, send ✨\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingInvite #DigitalInvite #IndianWedding #EInvite #ShaadiCard #ShaadiSeason #WeddingPlanning",
-  "status": "posted",
-  "music": "none",
-  "note": "Invite on phone and laptop, voiceover version",
-  "mediaId": "18091940201704094",
-  "postedAt": "2026-11-28T13:04:36.818Z",
-  "fbId": "1164768729746716"
- },
- {
-  "date": "2026-11-27",
-  "time_ist": "10:15",
-  "type": "carousel",
-  "files": [
-   "brand/tip-rooms-1.jpg",
-   "brand/tip-rooms-2.jpg",
-   "brand/tip-rooms-3.jpg",
-   "brand/tip-rooms-4.jpg",
-   "brand/tip-rooms-5.jpg"
-  ],
-  "caption": "Giving out hotel rooms for the wedding? Save this before you start 🏨\n\n1. Elders first: ground floor or near the lift\n2. Keep each family together, same floor\n3. Count people, not families\n4. Hold 2 or 3 spare rooms\n5. Closest family, closest to the venue\n6. Tell every family their hotel, room and check-in before they travel\n\nSend this to whoever is handling rooms in your family 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingPlanning #ShaadiKiTaiyari #IndianWedding #WeddingTips #ShaadiSeason #DestinationWedding #WeddingGuests",
-  "status": "posted",
-  "note": "Tip carousel: rooms for both families (Harsh adds music in the app)",
-  "mediaId": "18353252125285869",
-  "postedAt": "2026-11-27T04:49:09.703Z",
-  "fbDeleted": "1490798000785134_122102563005559727",
-  "fbOrder": 6,
-  "fbId": "1490798000785134_122102655171559727"
- },
- {
-  "date": "2026-11-28",
-  "time_ist": "10:00",
-  "type": "carousel",
-  "files": [
-   "brand/guests-hi-green-1.jpg",
-   "brand/guests-hi-green-2.jpg",
-   "brand/guests-hi-green-3.jpg",
-   "brand/guests-hi-green-4.jpg",
-   "brand/guests-hi-green-5.jpg",
-   "brand/guests-hi-green-6.jpg",
-   "brand/guests-hi-green-7.jpg",
-   "brand/guests-hi-green-8.jpg"
-  ],
-  "caption": "Har shaadi mein milne wale mehmaan 😂\n\n🍛 \"Khana kab khulega?\" wale uncle\n👀 \"Beta, tumhari kab?\" wali aunty\n🐍 Naagin dance specialist\n🤳 Camera wala cousin\n➕ \"Hum 4 hain… acha, 7\" wali family\n😴 Jisne sab sambhala\n\nAap kaun ho? Apni family ke #1 aur #2 ko tag karo 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #DesiWedding #WeddingMemes #ShaadiVibes #IndianFamily #DesiHumor",
-  "status": "posted",
-  "note": "Funny Hinglish carousel, mehndi green theme",
-  "mediaId": "18455031247132732",
-  "postedAt": "2026-11-28T09:30:57.309Z",
-  "fbId": "1490798000785134_122103667953559727"
- },
- {
-  "date": "2026-11-29",
-  "time_ist": "11:00",
-  "type": "carousel",
-  "files": [
-   "brand/er-green-1.jpg",
-   "brand/er-green-2.jpg",
-   "brand/er-green-3.jpg",
-   "brand/er-green-4.jpg",
-   "brand/er-green-5.jpg",
-   "brand/er-green-6.jpg",
-   "brand/er-green-7.jpg"
-  ],
-  "caption": "Shaadi planning: expectation vs reality 😂\n\n📝 Guest list: 150 log. Bas. → 420\n💃 Sangeet practice: 2 hafte → ek baar, video call pe\n💰 Budget fix hai → \"itna toh chalta hai\" × 37\n🐎 Baraat 7 baje → 9:15, ghodi bhi thak gayi\n🛋️ Shaadi ke baad aaram → 3 functions aur\n\nAapke ghar mein kaunsa hua? Comment karo 👇\nAur us family member ko tag karo jisne list 420 ki 😄\n\npadharoji.co.in (link in bio)\n\n#Padharoji #ExpectationVsReality #IndianWedding #ShaadiSeason #DesiWedding #WeddingMemes #ShaadiKiTaiyari #DesiHumor",
-  "status": "posted",
-  "note": "Funny, mehndi green",
-  "mediaId": "17875920069641901",
-  "postedAt": "2026-11-29T05:33:20.743Z",
-  "fbId": "1490798000785134_122104419057559727"
- },
- {
-  "date": "2026-11-29",
-  "time_ist": "14:50",
-  "type": "carousel",
-  "files": [
-   "brand/wa-tips-lavender-1.jpg",
-   "brand/wa-tips-lavender-2.jpg",
-   "brand/wa-tips-lavender-3.jpg",
-   "brand/wa-tips-lavender-4.jpg",
-   "brand/wa-tips-lavender-5.jpg"
-  ],
-  "caption": "Sending your wedding invite on WhatsApp? Save this first 💌\n\n1. Use their name, not a forwarded image\n2. One message per family, not per person\n3. Send it in the evening, when families are relaxed\n4. Put dates, venue map, dress code and stay in one place\n5. Send one gentle reminder before your reply date\n⭐ Never ask for a call back. Let them reply when it suits them.\n\nPadharoji does all 5 with one link per family. Guests reply name by name, no app or login.\n\nSend this to whoever is sending your invites 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingInvite #DigitalInvite #WhatsAppInvite #IndianWedding #WeddingTips #ShaadiSeason #WeddingPlanning",
-  "status": "posted",
-  "note": "Tips, lavender",
-  "mediaId": "18112795064209731",
-  "postedAt": "2026-11-29T09:22:35.352Z",
-  "fbId": "1490798000785134_122104609839559727"
- },
- {
-  "date": "2026-11-29",
-  "time_ist": "19:00",
-  "type": "reel",
-  "files": [
-   "brand/reel-tagline-tara.mp4"
-  ],
-  "caption": "Shaadi matlab mehmaan. Aur mehmaan matlab… invite, RSVP, kamra, pickup 😅\n\nIn sab ke liye… bas Padharoji use karo! 🙏\nBua ji se Sharma ji tak, har mehmaan ka hisaab ek jagah.\n\npadharoji.co.in\n\nAapki shaadi mein kitne mehmaan hain? Comment karo 👇\n\n#IndianWedding #Shaadi #WeddingGuests #ShaadiSeason #DesiWedding #WeddingPlanning #Padharoji",
-  "status": "preview",
-  "music": "none",
-  "trial": true,
-  "note": "Tagline ad, jamun theme, Tara (ElevenLabs) Hindi voiceover. Trial Reel at Harsh's request. Trial failed: account below Instagram trial-reel follower minimum (29 Nov)."
- },
- {
-  "date": "2026-11-30",
-  "time_ist": "18:00",
-  "type": "carousel",
-  "files": [
-   "brand/checklist30-1.jpg",
-   "brand/checklist30-2.jpg",
-   "brand/checklist30-3.jpg",
-   "brand/checklist30-4.jpg",
-   "brand/checklist30-5.jpg",
-   "brand/checklist30-6.jpg"
-  ],
-  "caption": "Shaadi se 30 din pehle: yeh 9 kaam abhi kar lo ✅\n\nWeek 1: guest list (naam ke saath), invite with reply date, elders ko call\nWeek 2: rooms + 2-3 extra, travel details, gaadi aur driver\nWeek 3-4: vendors confirm, caterer ko headcount, ek point person\n\nSave karo 📌 aur us cousin ko bhejo jo shaadi sambhal raha hai.\n\npadharoji.co.in\n\n#WeddingChecklist #ShaadiPlanning #IndianWedding #WeddingTips #ShaadiSeason #Padharoji",
-  "status": "posted",
-  "note": "Shaadi se 30 din pehle, lavender tips. Approved by Harsh for 6 PM.",
-  "mediaId": "18109758461633342",
-  "postedAt": "2026-11-30T12:33:16.484Z",
-  "fbId": "1490798000785134_122105678025559727"
- },
- {
-  "date": "2026-12-01",
-  "time_ist": "11:00",
-  "type": "reel",
-  "files": [
-   "brand/reel-rooms-cousin.mp4"
-  ],
-  "caption": "POV: you're the cousin handling rooms 🫠🏨\n\nBua ji wants the lift. Chachu's 4 became 7. Mama ji lands at 3:40 AM.\nEvery family has this cousin. Tag yours 👇\n\npadharoji.co.in\n\n#Padharoji #ShaadiSeason #IndianWedding #WeddingReels #DesiWedding #ShaadiKiTaiyari #CousinGoals #WeddingMemes",
-  "status": "preview",
-  "note": "Funny cousin Reel. Picked by Harsh 1 Dec. Held 1 Dec: Harsh wants Reels only with voiceover."
- },
- {
-  "date": "2026-12-01",
-  "time_ist": "19:00",
-  "type": "reel",
-  "files": [
-   "brand/reel-gift-ideas.mp4"
-  ],
-  "caption": "Three fridges. No washing machine. 🙈🎁\n\nWith Padharoji, you make a list of gifts you'd love. When a family picks one, it's crossed out for everyone else. Nobody sees who picked what.\n\nPrefer no gifts? Switch on \"Blessings only\" 🙏\n\nTag the family member who's already bought a fridge 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingGifts #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #WeddingPlanning #DesiWedding #WeddingReels",
-  "status": "preview",
-  "note": "Gift ideas Reel. Picked by Harsh 1 Dec. Held 1 Dec: Harsh wants Reels only with voiceover."
- },
- {
-  "date": "2026-12-02",
-  "time_ist": "11:00",
-  "type": "reel",
-  "files": [
-   "brand/reel-updates.mp4"
-  ],
-  "caption": "Sangeet moved to 8 pm. Now tell 80 families? 😰📞\n\nPost the change once on Padharoji. Every family it's for sees it at the top of their invite, and you send it on WhatsApp in one tap, with a tick for who's got it.\n\nPlans change. Everyone knows. ✅\n\nSave this for the week before your wedding 📌\npadharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #ShaadiKiTaiyari #WeddingReels #DesiWedding #BrideToBe",
-  "status": "preview",
-  "note": "Updates to families Reel. Picked by Harsh 1 Dec. Held 1 Dec: Harsh wants Reels only with voiceover."
- },
- {
-  "date": "2026-12-01",
-  "time_ist": "08:00",
-  "type": "carousel",
-  "files": [
-   "brand/dictionary-1.jpg",
-   "brand/dictionary-2.jpg",
-   "brand/dictionary-3.jpg",
-   "brand/dictionary-4.jpg",
-   "brand/dictionary-5.jpg",
-   "brand/dictionary-6.jpg",
-   "brand/dictionary-7.jpg",
-   "brand/dictionary-8.jpg"
-  ],
-  "caption": "Shaadi Dictionary 📖😂\nShaadi mein jo bola jaata hai… aur uska asli matlab.\n\n“Bas 5 minute” = kam se kam 1 ghanta\n“Adjust kar lo” = 1 kamra, 5 cousins\n“Tension mat lo” = ab asli tension shuru 😅\n\nAapke ghar ka favourite shabd kaunsa hai? Comment karo 👇\nAur us cousin ko tag karo jo sab “adjust” karwata hai.\n\npadharoji.co.in\n\n#ShaadiDictionary #IndianWedding #ShaadiSeason #DesiWedding #WeddingHumor #Hinglish #Padharoji",
-  "status": "posted",
-  "note": "Shaadi Dictionary, mehndi green.",
-  "mediaId": "18133160318500256",
-  "postedAt": "2026-12-01T02:33:32.947Z",
-  "fbId": "1490798000785134_122106233961559727"
- },
- {
-  "date": "2026-12-01",
-  "time_ist": "19:00",
-  "type": "carousel",
-  "files": [
-   "brand/trad-hindu-kesar-1.jpg",
-   "brand/trad-hindu-kesar-2.jpg",
-   "brand/trad-hindu-kesar-3.jpg",
-   "brand/trad-hindu-kesar-4.jpg",
-   "brand/trad-hindu-kesar-5.jpg",
-   "brand/trad-hindu-kesar-6.jpg",
-   "brand/trad-hindu-kesar-7.jpg",
-   "brand/trad-hindu-kesar-8.jpg",
-   "brand/trad-hindu-kesar-9.jpg"
-  ],
-  "caption": "The Hindu wedding, in 7 rituals 🪔\n\n💛 Haldi: turmeric from the family, for a glow and a blessing\n🌿 Mehendi: henna, with the groom's name hidden in the design\n🐎 Baraat: the groom arrives with music and dancing\n🌼 Jaimala: garlands that say \"I accept you\"\n🙏 Kanyadaan: parents bless the couple's new life together\n🔥 Saat Phere: seven rounds of the sacred fire, seven promises\n🥹 Vidaai: the farewell, and the rice thrown back for the family\n\nEvery family does it a little differently. How does yours? Tell us 👇\nSave this for the next wedding in the family 💛\n\nThis is #1 of our series \"Shaadi across India\". Next: Bengali, Gujarati, Marathi, Punjabi, Tamil, Muslim, Goan Catholic, Parsi and Jain weddings.\n\npadharoji.co.in\n\n#Padharoji #ShaadiAcrossIndia #HinduWedding #IndianWedding #WeddingRituals #IndianTraditions #ShaadiSeason #SaatPhere",
-  "status": "posted",
-  "note": "Shaadi across India #1: Hindu wedding, kesar.",
-  "mediaId": "18139843849741684",
-  "postedAt": "2026-12-01T13:33:40.644Z",
-  "fbId": "1490798000785134_122106617247559727"
- }
+  {
+    "date": "2026-11-23",
+    "time_ist": "02:20",
+    "type": "image",
+    "files": [
+      "day1/day1-logo-reveal.png"
+    ],
+    "caption": "Padharo sa 🙏\n\n\"Padharo\" is how Rajasthan welcomes a guest. Padharoji is how your wedding welcomes every family: who's coming, which room, who picks up whom, all in one calm place.\n\nOur mark is a paisley, the motif of mehendi and wedding silks, with a diya's glow inside 🪔\n\nNow live at padharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
+    "status": "posted",
+    "note": "Live test post at Harsh's ask (was 1 Dec 12:30)",
+    "mediaId": "18079362167727941",
+    "postedAt": "2026-11-22T20:55:15.285Z",
+    "fbOrder": 1,
+    "fbId": "1490798000785134_122101353255559727"
+  },
+  {
+    "date": "2026-11-23",
+    "time_ist": "14:30",
+    "type": "reel",
+    "files": [
+      "launch-video/padharoji-launch-final-v4.mp4"
+    ],
+    "caption": "Meet Padharoji 🙏\n\nI'm Harsh, and I built Padharoji for every family planning a big Indian wedding: guest lists, RSVPs, hotel rooms and pickups, all in one calm place. No more chasing relatives on WhatsApp.\n\nIt's free to use. Try it at padharoji.co.in\n\n#Padharoji #IndianWedding #WeddingPlanning #ShaadiSeason #BigFatIndianWedding #MadeInIndia",
+    "status": "posted",
+    "music": "none",
+    "note": "Harsh's launch video, posted by hand on Instagram; here only so it also goes to Facebook",
+    "fbOrder": 1,
+    "fbDeleted": "1475651740565894",
+    "fbId": "1471505511762475"
+  },
+  {
+    "date": "2026-11-24",
+    "time_ist": "20:50",
+    "type": "image",
+    "files": [
+      "week1/day3-founder-1.png"
+    ],
+    "caption": "Why Padharoji? 🙏\n\nEvery Indian wedding runs on love, and on a hundred phone calls. Who's coming, which room, which train, who goes to the station.\n\nI built Padharoji so families can spend those days together, not on the phone. One link per family, and every answer in one calm place.\n\nIf it helps your family's wedding, that's all I hoped for. Padharo sa 🪔\n\n– Harsh\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
+    "status": "posted",
+    "mediaId": "18002298438013803",
+    "postedAt": "2026-11-24T15:24:52.355Z",
+    "fbOrder": 2,
+    "fbDeleted": "1490798000785134_122102573367559727",
+    "fbId": "1490798000785134_122102654091559727"
+  },
+  {
+    "date": "2026-11-25",
+    "time_ist": "08:00",
+    "type": "reel",
+    "files": [
+      "voiceover/speed-up-voiceover.mp4"
+    ],
+    "caption": "How we made Padharoji 6× faster in one day ⚡\n\nThe database answered in 2 ms, but every API call took 0.78 s. Why? The API ran in the US and the database is in Mumbai, so every query crossed the ocean 🌊\n\nThe fix: move the API to a Mumbai server, next to the database.\nAPI call from India: 0.78 s → 0.125 s\n\nThen the phone side, on slow 4G:\n• Home page: 3.5 s → 2.5 s\n• JavaScript: 244 KB → 137 KB\n• Elements on the page: 8,614 → 1,235\n• Blank screens on tap: 53 → 0\n\nNow Grafana watches every endpoint live (p95 ≈ 22 ms).\n\nFull story on our blog: padharoji.co.in/blog (link in bio)\n\n#Padharoji #BuildInPublic #WebPerformance #IndianStartup #AWS #Mumbai #Developer #WeddingTech",
+    "status": "posted",
+    "music": "none",
+    "note": "Tech update: speed work, Harsh's voiceover",
+    "mediaId": "18143789134619908",
+    "postedAt": "2026-11-25T03:03:12.174Z",
+    "fbOrder": 3,
+    "fbDeleted": "4870589646509498",
+    "fbId": "29139754275645825"
+  },
+  {
+    "date": "2026-11-25",
+    "time_ist": "19:30",
+    "type": "reel",
+    "files": [
+      "voiceover/app-tour-reel-voiceover.mp4"
+    ],
+    "caption": "Your whole wedding. One app. 30 seconds ⏱️\n\nGuests ✅ Rooms ✅ Pickups ✅ Budget ✅ Invites ✅\n\nWhich part would help your family most? Tell me below 👇\n\nSend this to the person planning the next shaadi in your family 💌\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
+    "status": "posted",
+    "music": "none",
+    "note": "Harsh's own voiceover version of the app tour",
+    "fbOrder": 4,
+    "mediaId": "18157876489490248",
+    "postedAt": "2026-11-25T14:03:18.478Z",
+    "fbDeleted": "2187002608843341",
+    "fbId": "1422843726285844"
+  },
+  {
+    "date": "2026-11-25",
+    "time_ist": "20:30",
+    "type": "reel",
+    "files": [
+      "day1/day1-reel-padharo-sa.mp4"
+    ],
+    "caption": "Who's coming? Which room? Who picks up whom? 🤯\n\nPadharo sa. Your wedding guests, in one calm place ✨\n\npadharoji.co.in\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
+    "status": "preview"
+  },
+  {
+    "date": "2026-11-26",
+    "time_ist": "20:30",
+    "type": "carousel",
+    "files": [
+      "launch-carousel/slide-1.png",
+      "launch-carousel/slide-2.png",
+      "launch-carousel/slide-3.png",
+      "launch-carousel/slide-4.png",
+      "launch-carousel/slide-5.png",
+      "launch-carousel/slide-6.png"
+    ],
+    "caption": "Who's coming? Which room? Who picks up Mausi ji from the station? 🙏\n\nEvery Indian wedding runs on a hundred phone calls. Padharoji puts it all in one calm place:\n\n💌 Send one invite link on WhatsApp. Every family replies for everyone in their home.\n🏨 Give each family a room. They see it on their own link.\n🚉 Station and airport pickups, grouped by time. Send the list to the driver in one tap.\n💰 Two families, two books. Shared costs split, with Settle up.\n\n34 invite designs, including Hindu, Muslim, Christian, Sikh, Parsi, Buddhist and mixed-faith weddings. Free, and works on any phone. Guests never need to log in.\n\nPadharo sa 🪔 padharoji.co.in (link in bio)\n\nSave this for your wedding, and send it to the family group.\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #WeddingGuests #ShaadiKiTaiyari #DestinationWedding #WeddingIndia #BrideToBe #GroomToBe #WeddingChecklist",
+    "status": "preview"
+  },
+  {
+    "date": "2026-11-26",
+    "time_ist": "21:00",
+    "type": "reel",
+    "files": [
+      "voiceover/budget-vendors-voiceover.mp4"
+    ],
+    "caption": "9 vendors. 2 families. 1 budget. 😵💸\n\nPadharoji keeps the shaadi's money in one calm place:\n✅ Paid, to pay and what's left, at a glance\n✅ Vendors to book: see what's booked and what's left to find\n✅ Still talking? Save the quote. It stays out of your totals\n✅ Cost by function: Mehendi, Sangeet, Wedding\n✅ Add a payment, call or WhatsApp any vendor, download the budget\n✅ Each family keeps its own books. Shared costs split, Settle up shows who owes whom\n\nSave this for your planning days 📌\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingBudget #IndianWedding #ShaadiSeason #WeddingPlanning #ShaadiKiTaiyari #WeddingVendors #DesiWedding",
+    "status": "posted",
+    "music": "none",
+    "note": "Budget & vendors, Harsh's voiceover, posted now at his ask",
+    "mediaId": "18376525192214233",
+    "postedAt": "2026-11-26T16:03:05.886Z",
+    "fbDeleted": "1670200918165708",
+    "fbOrder": 5,
+    "fbId": "2139511350011636"
+  },
+  {
+    "date": "2026-11-27",
+    "time_ist": "18:30",
+    "type": "reel",
+    "files": [
+      "voiceover/wedding-switcher-voiceover.mp4"
+    ],
+    "caption": "One login. Every wedding in the family 💍\n\nYour own wedding, your sister's, your best friend's. On Padharoji, tap ⇅ at the top (or your profile card on a laptop) and switch in one tap. Helping with one side? It shows that too.\n\nMy weddings keeps them sorted: active, completed, archived.\n\nTag the cousin who's in every wedding group 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #ShaadiKiTaiyari #DesiWedding #WeddingReels #WeddingSeason",
+    "status": "posted",
+    "music": "none",
+    "note": "Wedding switcher, voiceover version",
+    "mediaId": "18136899754862877",
+    "postedAt": "2026-11-27T13:04:56.051Z",
+    "fbId": "3422132527970195"
+  },
+  {
+    "date": "2026-11-27",
+    "time_ist": "20:30",
+    "type": "reel",
+    "files": [
+      "week1/day2-reel-whatsapp-group.mp4"
+    ],
+    "caption": "Every shaadi WhatsApp group, ever 😅📱\n\nMausi ji wants her hotel. Chachu wants a pickup. Bua wants the Sangeet date.\n\nWith Padharoji, each family gets one link. They reply, you see every answer in one place.\n\nTag the cousin who runs your family group 👇\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
+    "status": "preview"
+  },
+  {
+    "date": "2026-11-28",
+    "time_ist": "20:30",
+    "type": "carousel",
+    "files": [
+      "week1/day4-invites-1.png",
+      "week1/day4-invites-2.png",
+      "week1/day4-invites-3.png",
+      "week1/day4-invites-4.png",
+      "week1/day4-invites-5.png"
+    ],
+    "caption": "Send one link on WhatsApp. Every family replies 💌\n\n1️⃣ They tap the link and see your invite, with their name on it\n2️⃣ One person answers for the whole family, function by function\n3️⃣ They get a thank you, and a page with their stay and pickup\n\nNo app to download. No login.\n\nSave this for when you send your invites 📌\n\n#Padharoji #WeddingInvite #WeddingInvitation #DigitalInvite #IndianWedding #ShaadiCard #EInvite #WeddingRSVP",
+    "status": "preview"
+  },
+  {
+    "date": "2026-11-29",
+    "time_ist": "20:30",
+    "type": "reel",
+    "files": [
+      "week1/day3-reel-app-tour.mp4"
+    ],
+    "caption": "Your whole wedding, one app 📲\n\nHome ➜ what to do next\nGuests ➜ every family, every reply\nRooms ➜ who stays where\nPickups ➜ station and airport, sorted\nBudget ➜ two families, two books\nInvites ➜ 34 designs, every faith\n\nTry it at padharoji.co.in (link in bio)\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
+    "status": "preview"
+  },
+  {
+    "date": "2026-11-30",
+    "time_ist": "20:30",
+    "type": "carousel",
+    "files": [
+      "week1/day5-faith-1.png",
+      "week1/day5-faith-2.png",
+      "week1/day5-faith-3.png",
+      "week1/day5-faith-4.png",
+      "week1/day5-faith-5.png",
+      "week1/day5-faith-6.png"
+    ],
+    "caption": "Every wedding, in its own colours 🌙🪔⛪🪯\n\nPadharoji has invite designs for Hindu, Muslim, Christian, Sikh, Parsi, Buddhist and mixed-faith weddings, from Nikah Noor and Anand Karaj to Goan Chapel and Bodhi Leaf.\n\nTap your faith and see only the designs made for it.\n\nShare this with a friend who is getting married this season 💛\n\n#Padharoji #Nikah #AnandKaraj #ChristianWedding #ParsiWedding #BuddhistWedding #InterfaithWedding #IndianWedding #WeddingInvite",
+    "status": "preview"
+  },
+  {
+    "date": "2026-12-02",
+    "time_ist": "20:30",
+    "type": "reel",
+    "files": [
+      "week1/day4-reel-designs.mp4"
+    ],
+    "caption": "34 invite designs. Which one is yours? 👀\n\nMarigold, Mehendi Hands, Royal Elephants, Diya Night, Kerala Backwaters and many more. Every family sees it with their own name.\n\nComment your favourite 👇\n\n#Padharoji #WeddingInvite #WeddingInvitation #DigitalInvite #IndianWedding #ShaadiCard #EInvite #WeddingRSVP",
+    "status": "preview"
+  },
+  {
+    "date": "2026-12-04",
+    "time_ist": "20:30",
+    "type": "carousel",
+    "files": [
+      "week1/day6-checklist-1.png",
+      "week1/day6-checklist-2.png",
+      "week1/day6-checklist-3.png"
+    ],
+    "caption": "8 things to ask every guest family 📝\n\n1. Who from the family is coming\n2. Which functions they'll attend\n3. Do they need a room\n4. When they arrive\n5. Train or flight number\n6. Do they need a pickup\n7. When they're leaving\n8. One WhatsApp number\n\nSave this, and send it to whoever is making the guest list 📌\n\n#Padharoji #WeddingChecklist #WeddingPlanning #IndianWedding #ShaadiKiTaiyari #DestinationWedding #BrideToBe #GroomToBe",
+    "status": "preview"
+  },
+  {
+    "date": "2026-12-06",
+    "time_ist": "20:30",
+    "type": "reel",
+    "files": [
+      "week1/day6-reel-family-reply.mp4"
+    ],
+    "caption": "How a family replies on Padharoji ⏱️\n\nTap the link from WhatsApp, say who's coming, done. Then their room and pickup are on one page.\n\nNo app. No login. Just a link.\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
+    "status": "preview"
+  },
+  {
+    "date": "2026-12-08",
+    "time_ist": "20:30",
+    "type": "carousel",
+    "files": [
+      "week1/day7-rooms-1.png",
+      "week1/day7-rooms-2.png",
+      "week1/day7-rooms-3.png",
+      "week1/day7-rooms-4.png"
+    ],
+    "caption": "Every family knows where they're staying 🏨\n\nSee who still needs a room across all your hotels. Pick a room, tick who stays. They see the hotel, check-in time and room on their own link.\n\nNo more calls the night before 🙏\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #BigFatIndianWedding #ShaadiKiTaiyari #WeddingIndia #WeddingGuests",
+    "status": "preview"
+  },
+  {
+    "date": "2026-12-10",
+    "time_ist": "20:30",
+    "type": "reel",
+    "files": [
+      "week1/day5-reel-faith-filter.mp4"
+    ],
+    "caption": "Nikah, Anand Karaj, church, pheras, and more 💛\n\nFilter invite designs by faith on Padharoji. padharoji.co.in\n\n#Padharoji #Nikah #AnandKaraj #ChristianWedding #ParsiWedding #BuddhistWedding #InterfaithWedding #IndianWedding #WeddingInvite",
+    "status": "preview"
+  },
+  {
+    "date": "2026-12-12",
+    "time_ist": "20:30",
+    "type": "reel",
+    "files": [
+      "week1/day7-reel-give-room.mp4"
+    ],
+    "caption": "10 families still need a room? 😰\n\nTap \"Give a room\", pick a room, tick who stays. Done ✅\n\npadharoji.co.in\n\n#Padharoji #WeddingReels #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #DesiWedding #WeddingPlanning",
+    "status": "preview"
+  },
+  {
+    "date": "2026-11-28",
+    "time_ist": "18:30",
+    "type": "reel",
+    "files": [
+      "voiceover/invite-views-voiceover.mp4"
+    ],
+    "caption": "Your invite, on every screen 📱💻\n\nMost families open your invite on a phone. Some on a laptop. On Padharoji you can preview any design both ways before you send it. One tap to switch, no reload.\n\n34 designs. Pick yours, check both views, send ✨\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingInvite #DigitalInvite #IndianWedding #EInvite #ShaadiCard #ShaadiSeason #WeddingPlanning",
+    "status": "posted",
+    "music": "none",
+    "note": "Invite on phone and laptop, voiceover version",
+    "mediaId": "18091940201704094",
+    "postedAt": "2026-11-28T13:04:36.818Z",
+    "fbId": "1164768729746716"
+  },
+  {
+    "date": "2026-11-27",
+    "time_ist": "10:15",
+    "type": "carousel",
+    "files": [
+      "brand/tip-rooms-1.jpg",
+      "brand/tip-rooms-2.jpg",
+      "brand/tip-rooms-3.jpg",
+      "brand/tip-rooms-4.jpg",
+      "brand/tip-rooms-5.jpg"
+    ],
+    "caption": "Giving out hotel rooms for the wedding? Save this before you start 🏨\n\n1. Elders first: ground floor or near the lift\n2. Keep each family together, same floor\n3. Count people, not families\n4. Hold 2 or 3 spare rooms\n5. Closest family, closest to the venue\n6. Tell every family their hotel, room and check-in before they travel\n\nSend this to whoever is handling rooms in your family 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingPlanning #ShaadiKiTaiyari #IndianWedding #WeddingTips #ShaadiSeason #DestinationWedding #WeddingGuests",
+    "status": "posted",
+    "note": "Tip carousel: rooms for both families (Harsh adds music in the app)",
+    "mediaId": "18353252125285869",
+    "postedAt": "2026-11-27T04:49:09.703Z",
+    "fbDeleted": "1490798000785134_122102563005559727",
+    "fbOrder": 6,
+    "fbId": "1490798000785134_122102655171559727"
+  },
+  {
+    "date": "2026-11-28",
+    "time_ist": "10:00",
+    "type": "carousel",
+    "files": [
+      "brand/guests-hi-green-1.jpg",
+      "brand/guests-hi-green-2.jpg",
+      "brand/guests-hi-green-3.jpg",
+      "brand/guests-hi-green-4.jpg",
+      "brand/guests-hi-green-5.jpg",
+      "brand/guests-hi-green-6.jpg",
+      "brand/guests-hi-green-7.jpg",
+      "brand/guests-hi-green-8.jpg"
+    ],
+    "caption": "Har shaadi mein milne wale mehmaan 😂\n\n🍛 \"Khana kab khulega?\" wale uncle\n👀 \"Beta, tumhari kab?\" wali aunty\n🐍 Naagin dance specialist\n🤳 Camera wala cousin\n➕ \"Hum 4 hain… acha, 7\" wali family\n😴 Jisne sab sambhala\n\nAap kaun ho? Apni family ke #1 aur #2 ko tag karo 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #DesiWedding #WeddingMemes #ShaadiVibes #IndianFamily #DesiHumor",
+    "status": "posted",
+    "note": "Funny Hinglish carousel, mehndi green theme",
+    "mediaId": "18455031247132732",
+    "postedAt": "2026-11-28T09:30:57.309Z",
+    "fbId": "1490798000785134_122103667953559727"
+  },
+  {
+    "date": "2026-11-29",
+    "time_ist": "11:00",
+    "type": "carousel",
+    "files": [
+      "brand/er-green-1.jpg",
+      "brand/er-green-2.jpg",
+      "brand/er-green-3.jpg",
+      "brand/er-green-4.jpg",
+      "brand/er-green-5.jpg",
+      "brand/er-green-6.jpg",
+      "brand/er-green-7.jpg"
+    ],
+    "caption": "Shaadi planning: expectation vs reality 😂\n\n📝 Guest list: 150 log. Bas. → 420\n💃 Sangeet practice: 2 hafte → ek baar, video call pe\n💰 Budget fix hai → \"itna toh chalta hai\" × 37\n🐎 Baraat 7 baje → 9:15, ghodi bhi thak gayi\n🛋️ Shaadi ke baad aaram → 3 functions aur\n\nAapke ghar mein kaunsa hua? Comment karo 👇\nAur us family member ko tag karo jisne list 420 ki 😄\n\npadharoji.co.in (link in bio)\n\n#Padharoji #ExpectationVsReality #IndianWedding #ShaadiSeason #DesiWedding #WeddingMemes #ShaadiKiTaiyari #DesiHumor",
+    "status": "posted",
+    "note": "Funny, mehndi green",
+    "mediaId": "17875920069641901",
+    "postedAt": "2026-11-29T05:33:20.743Z",
+    "fbId": "1490798000785134_122104419057559727"
+  },
+  {
+    "date": "2026-11-29",
+    "time_ist": "14:50",
+    "type": "carousel",
+    "files": [
+      "brand/wa-tips-lavender-1.jpg",
+      "brand/wa-tips-lavender-2.jpg",
+      "brand/wa-tips-lavender-3.jpg",
+      "brand/wa-tips-lavender-4.jpg",
+      "brand/wa-tips-lavender-5.jpg"
+    ],
+    "caption": "Sending your wedding invite on WhatsApp? Save this first 💌\n\n1. Use their name, not a forwarded image\n2. One message per family, not per person\n3. Send it in the evening, when families are relaxed\n4. Put dates, venue map, dress code and stay in one place\n5. Send one gentle reminder before your reply date\n⭐ Never ask for a call back. Let them reply when it suits them.\n\nPadharoji does all 5 with one link per family. Guests reply name by name, no app or login.\n\nSend this to whoever is sending your invites 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingInvite #DigitalInvite #WhatsAppInvite #IndianWedding #WeddingTips #ShaadiSeason #WeddingPlanning",
+    "status": "posted",
+    "note": "Tips, lavender",
+    "mediaId": "18112795064209731",
+    "postedAt": "2026-11-29T09:22:35.352Z",
+    "fbId": "1490798000785134_122104609839559727"
+  },
+  {
+    "date": "2026-11-29",
+    "time_ist": "19:00",
+    "type": "reel",
+    "files": [
+      "brand/reel-tagline-tara.mp4"
+    ],
+    "caption": "Shaadi matlab mehmaan. Aur mehmaan matlab… invite, RSVP, kamra, pickup 😅\n\nIn sab ke liye… bas Padharoji use karo! 🙏\nBua ji se Sharma ji tak, har mehmaan ka hisaab ek jagah.\n\npadharoji.co.in\n\nAapki shaadi mein kitne mehmaan hain? Comment karo 👇\n\n#IndianWedding #Shaadi #WeddingGuests #ShaadiSeason #DesiWedding #WeddingPlanning #Padharoji",
+    "status": "preview",
+    "music": "none",
+    "trial": true,
+    "note": "Tagline ad, jamun theme, Tara (ElevenLabs) Hindi voiceover. Trial Reel at Harsh's request. Trial failed: account below Instagram trial-reel follower minimum (29 Nov)."
+  },
+  {
+    "date": "2026-11-30",
+    "time_ist": "18:00",
+    "type": "carousel",
+    "files": [
+      "brand/checklist30-1.jpg",
+      "brand/checklist30-2.jpg",
+      "brand/checklist30-3.jpg",
+      "brand/checklist30-4.jpg",
+      "brand/checklist30-5.jpg",
+      "brand/checklist30-6.jpg"
+    ],
+    "caption": "Shaadi se 30 din pehle: yeh 9 kaam abhi kar lo ✅\n\nWeek 1: guest list (naam ke saath), invite with reply date, elders ko call\nWeek 2: rooms + 2-3 extra, travel details, gaadi aur driver\nWeek 3-4: vendors confirm, caterer ko headcount, ek point person\n\nSave karo 📌 aur us cousin ko bhejo jo shaadi sambhal raha hai.\n\npadharoji.co.in\n\n#WeddingChecklist #ShaadiPlanning #IndianWedding #WeddingTips #ShaadiSeason #Padharoji",
+    "status": "posted",
+    "note": "Shaadi se 30 din pehle, lavender tips. Approved by Harsh for 6 PM.",
+    "mediaId": "18109758461633342",
+    "postedAt": "2026-11-30T12:33:16.484Z",
+    "fbId": "1490798000785134_122105678025559727"
+  },
+  {
+    "date": "2026-12-01",
+    "time_ist": "11:00",
+    "type": "reel",
+    "files": [
+      "brand/reel-rooms-cousin.mp4"
+    ],
+    "caption": "POV: you're the cousin handling rooms 🫠🏨\n\nBua ji wants the lift. Chachu's 4 became 7. Mama ji lands at 3:40 AM.\nEvery family has this cousin. Tag yours 👇\n\npadharoji.co.in\n\n#Padharoji #ShaadiSeason #IndianWedding #WeddingReels #DesiWedding #ShaadiKiTaiyari #CousinGoals #WeddingMemes",
+    "status": "preview",
+    "note": "Funny cousin Reel. Picked by Harsh 1 Dec. Held 1 Dec: Harsh wants Reels only with voiceover."
+  },
+  {
+    "date": "2026-12-01",
+    "time_ist": "19:00",
+    "type": "reel",
+    "files": [
+      "brand/reel-gift-ideas.mp4"
+    ],
+    "caption": "Three fridges. No washing machine. 🙈🎁\n\nWith Padharoji, you make a list of gifts you'd love. When a family picks one, it's crossed out for everyone else. Nobody sees who picked what.\n\nPrefer no gifts? Switch on \"Blessings only\" 🙏\n\nTag the family member who's already bought a fridge 👇\npadharoji.co.in (link in bio)\n\n#Padharoji #WeddingGifts #IndianWedding #ShaadiSeason #ShaadiKiTaiyari #WeddingPlanning #DesiWedding #WeddingReels",
+    "status": "preview",
+    "note": "Gift ideas Reel. Picked by Harsh 1 Dec. Held 1 Dec: Harsh wants Reels only with voiceover."
+  },
+  {
+    "date": "2026-12-02",
+    "time_ist": "11:00",
+    "type": "reel",
+    "files": [
+      "brand/reel-updates.mp4"
+    ],
+    "caption": "Sangeet moved to 8 pm. Now tell 80 families? 😰📞\n\nPost the change once on Padharoji. Every family it's for sees it at the top of their invite, and you send it on WhatsApp in one tap, with a tick for who's got it.\n\nPlans change. Everyone knows. ✅\n\nSave this for the week before your wedding 📌\npadharoji.co.in (link in bio)\n\n#Padharoji #IndianWedding #ShaadiSeason #WeddingPlanning #ShaadiKiTaiyari #WeddingReels #DesiWedding #BrideToBe",
+    "status": "preview",
+    "note": "Updates to families Reel. Picked by Harsh 1 Dec. Held 1 Dec: Harsh wants Reels only with voiceover."
+  },
+  {
+    "date": "2026-12-01",
+    "time_ist": "08:00",
+    "type": "carousel",
+    "files": [
+      "brand/dictionary-1.jpg",
+      "brand/dictionary-2.jpg",
+      "brand/dictionary-3.jpg",
+      "brand/dictionary-4.jpg",
+      "brand/dictionary-5.jpg",
+      "brand/dictionary-6.jpg",
+      "brand/dictionary-7.jpg",
+      "brand/dictionary-8.jpg"
+    ],
+    "caption": "Shaadi Dictionary 📖😂\nShaadi mein jo bola jaata hai… aur uska asli matlab.\n\n“Bas 5 minute” = kam se kam 1 ghanta\n“Adjust kar lo” = 1 kamra, 5 cousins\n“Tension mat lo” = ab asli tension shuru 😅\n\nAapke ghar ka favourite shabd kaunsa hai? Comment karo 👇\nAur us cousin ko tag karo jo sab “adjust” karwata hai.\n\npadharoji.co.in\n\n#ShaadiDictionary #IndianWedding #ShaadiSeason #DesiWedding #WeddingHumor #Hinglish #Padharoji",
+    "status": "posted",
+    "note": "Shaadi Dictionary, mehndi green.",
+    "mediaId": "18133160318500256",
+    "postedAt": "2026-12-01T02:33:32.947Z",
+    "fbId": "1490798000785134_122106233961559727"
+  },
+  {
+    "date": "2026-12-01",
+    "time_ist": "19:00",
+    "type": "carousel",
+    "files": [
+      "brand/trad-hindu-kesar-1.jpg",
+      "brand/trad-hindu-kesar-2.jpg",
+      "brand/trad-hindu-kesar-3.jpg",
+      "brand/trad-hindu-kesar-4.jpg",
+      "brand/trad-hindu-kesar-5.jpg",
+      "brand/trad-hindu-kesar-6.jpg",
+      "brand/trad-hindu-kesar-7.jpg",
+      "brand/trad-hindu-kesar-8.jpg",
+      "brand/trad-hindu-kesar-9.jpg"
+    ],
+    "caption": "The Hindu wedding, in 7 rituals 🪔\n\n💛 Haldi: turmeric from the family, for a glow and a blessing\n🌿 Mehendi: henna, with the groom's name hidden in the design\n🐎 Baraat: the groom arrives with music and dancing\n🌼 Jaimala: garlands that say \"I accept you\"\n🙏 Kanyadaan: parents bless the couple's new life together\n🔥 Saat Phere: seven rounds of the sacred fire, seven promises\n🥹 Vidaai: the farewell, and the rice thrown back for the family\n\nEvery family does it a little differently. How does yours? Tell us 👇\nSave this for the next wedding in the family 💛\n\nThis is #1 of our series \"Shaadi across India\". Next: Bengali, Gujarati, Marathi, Punjabi, Tamil, Muslim, Goan Catholic, Parsi and Jain weddings.\n\npadharoji.co.in\n\n#Padharoji #ShaadiAcrossIndia #HinduWedding #IndianWedding #WeddingRituals #IndianTraditions #ShaadiSeason #SaatPhere",
+    "status": "posted",
+    "note": "Shaadi across India #1: Hindu wedding, kesar.",
+    "mediaId": "18139843849741684",
+    "postedAt": "2026-12-01T13:33:40.644Z",
+    "fbId": "1490798000785134_122106617247559727"
+  },
+  {
+    "date": "2026-12-02",
+    "time_ist": "08:00",
+    "type": "carousel",
+    "files": [
+      "brand/honest-1.jpg",
+      "brand/honest-2.jpg",
+      "brand/honest-3.jpg",
+      "brand/honest-4.jpg"
+    ],
+    "caption": "Agar RSVP card honest hota… 😅📝\n\n☐ Sirf khana khaane aa rahe hain\n☐ Rishta dhundne aa rahe hain\n☐ Naraaz hone aa rahe hain (Phupha ji ke liye reserved)\n\nAapke rishtedaar kaunsa box tick karenge? Comment mein number likho 1 se 6 👇\nAur is post ko family group mein bhejo.\n\npadharoji.co.in\n\n#ShaadiSeason #IndianWedding #DesiWedding #WeddingHumor #RSVP #Hinglish #Padharoji",
+    "status": "approved",
+    "note": "Honest RSVP card, mehndi green."
+  },
+  {
+    "date": "2026-12-02",
+    "time_ist": "18:00",
+    "type": "carousel",
+    "files": [
+      "brand/phupha-1.jpg",
+      "brand/phupha-2.jpg",
+      "brand/phupha-3.jpg",
+      "brand/phupha-4.jpg",
+      "brand/phupha-5.jpg",
+      "brand/phupha-6.jpg",
+      "brand/phupha-7.jpg",
+      "brand/phupha-8.jpg",
+      "brand/phupha-9.jpg"
+    ],
+    "caption": "Phupha ji naraaz kyun hain? 😤 7 asli reasons.\n\nGate pe welcome nahi hua. Paneer khatam ho gaya. Stage pe naam nahi liya…\nAur #7: koi reason hi nahi 🤷\n\nAapke phupha ji kaunse number pe naraaz hue? Comment karo 👇\nIs post ko family group mein bhejo (Phupha ji ko mat dikhana 😄)\n\npadharoji.co.in\n\n#PhuphaJi #ShaadiSeason #IndianWedding #DesiWedding #WeddingHumor #Hinglish #Padharoji",
+    "status": "approved",
+    "note": "Phupha ji naraaz kyun hain, mehndi green."
+  }
 ]
