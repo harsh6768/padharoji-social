@@ -19,6 +19,7 @@ Each kind of post has its own colour, so the grid stays easy to read. Cover and 
 | Tips and recommendations | Lavender | `#ece4f7` → `#d6c8ef` | deep purple `#2e1a4f` | purple `#8a3fa0` |
 | Traditions ("Shaadi across India") | Kesar cream | `#fff1dc` → `#fbd9b0` | dark brown `#4a1d12` | burnt orange `#b4461b` |
 | Ads and launches (e.g. tagline "Shaadi matlab mehmaan. Mehmaan matlab Padharoji.") | Jamun (deep purple) | `#5b2a86` → `#3a1660` | cream `#fff7e8` | gold `#ffc24a` |
+| Founder notes (personal posts from Harsh) | Blush pink | `#fde8ef` → `#f7c9d9` | dark plum `#4a1030` | rani pink `#c2185b` |
 
 - Text colours follow a contrast check: dark backgrounds get light text, light backgrounds get dark text. Never black on blue, or white on yellow.
 - Spare themes (not in use): sky blue (travel and stay), rani pink (special days), peacock blue. Marigold was tried and dropped.
