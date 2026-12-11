@@ -4,7 +4,7 @@ Posts Padharoji's Instagram (@padharoji.co.in) automatically, and the same posts
 
 - `queue/*.json`: one file per week. Each post has a date, a time (IST), a type (`image`, `carousel`, `reel`), its files in `media/`, a caption and a status.
 - Status: `preview` (waiting for Harsh's OK) → `approved` (will post at its time) → `posted` (set by the job).
-- `.github/workflows/post.yml` runs every hour (GitHub often starts scheduled runs late, sometimes by hours, so an hourly check keeps posts close to their time). It runs every 30 minutes, on the hour and half hour in IST, so a post set for 19:30 goes out soon after 7:30 PM. Use times ending in :00 or :30. It posts every approved item that is due and saves the new status back to the repo.
+- `.github/workflows/post.yml` runs 3 times a day: 9:00 AM, 7:00 PM and 7:30 PM IST. Until 11 Dec 2026 it ran every 30 minutes, and that used up the free GitHub Actions minutes for this private repo, so GitHub refused every run ("recent account payments have failed or your spending limit needs to be increased"). In plain words: the robot checked so often that it ran out of free time. Technically: about 48 runs a day of 1-2 billed minutes each is more than the 2,000 free minutes a month. Schedule posts at 7 PM IST; for any other time, use Actions → Post to Instagram → Run workflow (manual runs also need minutes). It posts every approved item that is due and saves the new status back to the repo.
 - If something fails, the run stops and GitHub emails you. A post is marked `posted` only after Instagram confirms it, so nothing is ever posted twice.
 - Tests: `node --test`
 
